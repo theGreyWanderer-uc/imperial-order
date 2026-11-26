@@ -1,0 +1,130 @@
+[21:25] (@LTCOL_Ardellian): Welcome to the Warbird Wing meeting #1
+[21:25] * %COL_Zeero grumbles
+[21:26] (@LTCOL_Ardellian): First item, meetings times
+[21:27] (@LTCOL_Ardellian): Wing meetings will be held straight after the IO meetings on Mondays
+[21:27] (@LTCOL_Ardellian): Does everyone agree to that? Aye if you're for, Nay if against
+[21:27] (%MG_Hornet): Aye
+[21:28] * %MG_Hornet prods Zeek
+[21:29] * @LTCOL_Ardellian hits Zeek with the meeting minutes
+[21:29] (%COL_Zeero): Alright
+[21:29] (@LTCOL_Ardellian): Aye or Nay?
+[21:29] (%COL_Zeero): I guess
+[21:29] (%COL_Zeero): I doubt I will be able to make meetings regularly regardless of time
+[21:29] (@LTCOL_Ardellian): What day would you be able to come if not Mondays?
+[21:30] *** Emperor_Larsen (~Merlin@coruscant.net) has joined #warbird_wing
+[21:30] (%COL_Zeero): I honestly do not know. I do not have regular access to the internet.
+[21:30] (%COL_Zeero): I am only on when I get on
+[21:30] (%COL_Zeero): when I can rather
+[21:30] * %MG_Hornet salutes and bows
+[21:30] (@LTCOL_Ardellian): Ok
+[21:31] * %COL_Zeero salutes quickly
+[21:31] (@LTCOL_Ardellian): Well, the meeting stands for Mondays at the tentative time of 5.30PM EST, officially after the Imperial Order meetings
+[21:32] (@LTCOL_Ardellian): Gaming events:
+[21:32] (@LTCOL_Ardellian): In an effort to boost Warbird activity, we are going to organise Wing competitions
+[21:33] (@LTCOL_Ardellian): For this, I would like each of you to confirm the RPG system they are using (if multiple, state all)
+[21:33] (@LTCOL_Ardellian): MG_Hornet?
+[21:34] (%MG_Hornet): uhh.. the one we've used before, not the new one
+[21:34] * %MG_Hornet smirks D6 i think
+[21:34] (@LTCOL_Ardellian): COL_Zeero?
+[21:35] (%COL_Zeero): D6 and D20
+[21:35] (@LTCOL_Ardellian): Ok
+[21:35] * %COL_Zeero hugs his $60 D20 rulebook
+[21:35] (@LTCOL_Ardellian): So the common mode is at the moment D6 and that is what we will use for now
+[21:35] (@LTCOL_Ardellian): D20 will be studied and tutorials need to be written. Could you do that, COL_Zeero?
+[21:35] (%MG_Hornet): i'll learn D20 sometime soon i hope
+[21:35] (@LTCOL_Ardellian): Me too, but at the moment, I don't have time
+[21:36] (%COL_Zeero): If I can find the time, then I certainly will write the tutorials. I'm hoping it will not be too long before I get a hub or router
+[21:36] (@LTCOL_Ardellian): Ok, that's acceptable
+[21:36] (@LTCOL_Ardellian): COL_Zeero will be in charge of writting basic character creation tutorials and any other items he finds necessary
+[21:37] (@LTCOL_Ardellian): Gaming nights:
+[21:37] (@LTCOL_Ardellian): Gaming will be held in the GMT evening at weekends and an additional weekday will be picked after the poll results are reviewed
+[21:37] (@LTCOL_Ardellian): That means that we'll be gaming around the time it is now
+[21:38] (%COL_Zeero): around this time, I am at school during the week.
+[21:38] (%MG_Hornet): uhh weekends, they gonna be tough, depends on my schedule for work during that week
+[21:40] (@LTCOL_Ardellian): In your next news and update, I want you to encourage your officers to vote on the poll
+[21:40] (%MG_Hornet): but if we keep up the "After Battle Reports" i'll be fine
+[21:40] (%COL_Zeero): brb
+[21:41] (%COL_Zeero): back
+[21:42] (@LTCOL_Ardellian): wb
+[21:42] (@LTCOL_Ardellian): Yes, we are keeping up with the After Battle Reports and extending it to Creative writting
+[21:42] (%MG_Hornet): ok
+[21:42] (@LTCOL_Ardellian): That means that if anyone wants to write a story on the battle, using the log or whatever, they can
+[21:43] * %MG_Hornet nods
+[21:43] (@LTCOL_Ardellian): Motivate your troops to show up at the meetings and at the gaming events
+[21:43] (@LTCOL_Ardellian): Does anyone have anything to add to this?
+[21:43] (%MG_Hornet): no, ma'am
+[21:44] (%COL_Zeero): No
+[21:44] (@LTCOL_Ardellian): Warbird Site
+[21:44] (@LTCOL_Ardellian): A new Warbird site is being coded as we speak
+[21:44] (@LTCOL_Ardellian): By myself and Col Shadow of Avenger
+[21:44] (@LTCOL_Ardellian): I changed the menu style, so I need information from you via email
+[21:45] (%MG_Hornet): Which info is that?
+[21:45] (@LTCOL_Ardellian): One second, I'm doing the list :)
+[21:46] (%MG_Hornet): :)
+[21:46] (@LTCOL_Ardellian): I need: Roster, Webpage address, Commander email
+[21:46] (@LTCOL_Ardellian): So it stands to reason that the squadron pages will need to be up to date at all times
+[21:46] (%MG_Hornet): yep
+[21:47] (%MG_Hornet): recently Davis has been doing mine, i think he might still help me out
+[21:47] (@LTCOL_Ardellian): The colour scheme adopted is Blue, grey and white background
+[21:48] *** COL_Zeero (COL_Zeero@DynastyNet-35712.vs.shawcable.net) Quit (Ping timeout)
+[21:48] (@LTCOL_Ardellian): I'm going to upload the menu page in a second, so you can see it
+[21:48] *** COL_Zeero (COL_Zeero@DynastyNet-35712.vs.shawcable.net) has joined #warbird_wing
+[21:48] *** ChanServ sets mode: +h COL_Zeero
+[21:48] (@LTCOL_Ardellian): wb
+[21:49] (%COL_Zeero): Thank you
+[21:49] (%MG_Hornet): wb
+[21:49] (%COL_Zeero): Windows problems, had to reboot
+[21:51] (@LTCOL_Ardellian): Looks like the menu doesn't work
+[21:52] * @LTCOL_Ardellian laughs
+[21:52] (@LTCOL_Ardellian): Ok, so it won't work if you don't upload the script
+[21:52] (@LTCOL_Ardellian): lol
+[21:53] (@LTCOL_Ardellian): http://warbird.tcm-services.net/beta/menu.php
+[21:53] (@LTCOL_Ardellian): Take a moment to explore the menu, let me know if i have forgotten something
+[21:53] (@LTCOL_Ardellian): Note that NONE of the links work at the moment
+[21:54] (%MG_Hornet): Wing History?
+[21:55] (@LTCOL_Ardellian): Yes?
+[21:56] (%MG_Hornet): should that be a link?
+[21:58] (@LTCOL_Ardellian): It unfolds
+[21:58] (@LTCOL_Ardellian): Another level under neath
+[21:59] (%MG_Hornet): ok
+[22:02] (@LTCOL_Ardellian): Anything else?
+[22:03] * %MG_Hornet shakes head
+[22:04] (%COL_Zeero): Nope
+[22:06] (@LTCOL_Ardellian): RPG Logs
+[22:06] (@LTCOL_Ardellian): I want you to gather all the logs you have and make them into html files so that they can be added to the Warbird log page
+[22:07] (@LTCOL_Ardellian): It's important that all sessions can be accessible to the wing members
+[22:07] * %MG_Hornet nods
+[22:07] (%MG_Hornet): as a member of Sec-Ra log is enabled so i keep track of everything
+[22:07] (@LTCOL_Ardellian): So my email is always open and waiting for those logs
+[22:09] (%MG_Hornet): you got it, i don't have any logs currently though
+[22:09] (@LTCOL_Ardellian): Is anyone else but you accessing the Squadron sites?
+[22:09] (@LTCOL_Ardellian): I don't mind if there are old logs
+[22:09] (%MG_Hornet): accessing? u mean going over them?
+[22:09] (@LTCOL_Ardellian): No, I mean FTPing
+[22:10] * %MG_Hornet don't know how FTPing
+[22:10] (@LTCOL_Ardellian): Who updates your site?
+[22:11] (%MG_Hornet): it used to be Davis, i gotta e-mail him
+[22:11] (%MG_Hornet): but since the transfer to Leviathan i've been busy, track ending, MCAS exam things, work starting
+[22:12] (@LTCOL_Ardellian): Ok, well from now on, we're moving the Squadron sites to the main warbird site and deleting the private FPT
+[22:12] (@LTCOL_Ardellian): FTPs
+[22:12] (%MG_Hornet): ok
+[22:13] * @LTCOL_Ardellian pokes Zeero
+[22:13] (%COL_Zeero): okay, I guess. I'll have to talk to Gahlo
+[22:15] (@LTCOL_Ardellian): The Warbird FTP will be allowed only to the WCO, WXO, as per the Wing Current order
+[22:15] (@LTCOL_Ardellian): If you need to update your pages, then you'll have to ask one of those two
+[22:15] (@LTCOL_Ardellian): It's probably a temporary mesure until TCM gets more FTP accounts, ok?
+[22:15] (%COL_Zeero): both of whom do not exist :)
+[22:16] (@LTCOL_Ardellian): At the moment, I'm performing the updates specified to me by the former WCO
+[22:16] (@LTCOL_Ardellian): So I'm the only one with access
+[22:17] (@LTCOL_Ardellian): Do either of you have private offices with separate FTP accounts?
+[22:17] * %MG_Hornet used to
+[22:17] (%COL_Zeero): nay
+[22:18] (@LTCOL_Ardellian): Ok
+[22:19] (@LTCOL_Ardellian): Do either of you have questions, queries, demands, whatever?
+[22:19] (%COL_Zeero): Are we there yet Lily? :P
+[22:19] (@LTCOL_Ardellian): Are we where yet?
+[22:20] (@LTCOL_Ardellian): Oh... Very funny
+[22:20] (%MG_Hornet): hehe
+[22:20] (%MG_Hornet): no questions, ma'am
+[22:20] (%COL_Zeero): No questions from me
+[22:21] (@LTCOL_Ardellian): The Wing meeting is hereby adjourned... Next one will be held on May 26

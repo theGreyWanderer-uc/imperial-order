@@ -1,0 +1,68 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>navbar</title>
+<script language="javascript">
+<!--
+
+if (document.images) {
+
+  image1on = new Image();
+  image1on.src = "main_on.jpg";
+
+  image2on = new Image();
+  image2on.src = "bio_on.jpg";
+
+  image3on = new Image();
+  image3on.src = "uniform_on.jpg";
+
+  image4on = new Image();
+  image4on.src = "medals_on.jpg";
+
+  image5on = new Image();
+  image5on.src = "links_on.jpg";
+
+  image1off = new Image();
+  image1off.src = "main_off.jpg";
+
+  image2off = new Image();
+  image2off.src = "bio_off.jpg";
+
+  image3off = new Image();
+  image3off.src = "uniform_off.jpg";
+
+  image4off = new Image();
+  image4off.src = "medals_off.jpg";
+
+  image5off = new Image();
+  image5off.src = "links_off.jpg";
+}
+
+function hiliteOn(imageName) {
+  if (document.images) {
+    document[imageName].src = eval(imageName + "on.src");
+		 }
+}
+
+function hiliteOff(imageName) {
+  if (document.images) {
+    document[imageName].src = eval(imageName + "off.src");
+		}
+}
+
+// -->
+</script>
+<link rel="stylesheet" type="text/css" href="max.css" />
+</head>
+<body>
+<div align="center">
+<a href="office.htm" target="main" onmouseover="hiliteOn('image1'); self.status='Main Page';return true" onmouseout="hiliteOff('image1'); self.status=''"><img src="main_off.jpg" alt="main" border="0" name="image1" /></a>
+<a href="bio.htm" target="main" onmouseover="hiliteOn('image2'); self.status='Bio';return true" onmouseout="hiliteOff('image2'); self.status=''"><img src="bio_off.jpg" alt="bio" border="0" name="image2" /></a>
+<a href="uniform.htm" target="main" onmouseover="hiliteOn('image3'); self.status='Uniform';return true" onmouseout="hiliteOff('image3'); self.status=''"><img src="uniform_off.jpg" alt="unifrom" border="0" name="image3" /></a>
+<a href="medals.htm" target="main" onmouseover="hiliteOn('image4'); self.status='Medals';return true" onmouseout="hiliteOff('image4'); self.status=''"><img src="medals_off.jpg" alt="medals" border="0" name="image4" /></a>
+<a href="links.htm" target="main" onmouseover="hiliteOn('image5'); self.status='Links';return true" onmouseout="hiliteOff('image5'); self.status=''"><img src="links_off.jpg" alt="links" border="0" name="image5" /></a>
+</div>
+</body>
+</html>
+

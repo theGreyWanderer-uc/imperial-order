@@ -1,0 +1,170 @@
+Typical Carrectors:
+
+Imperial Stormtroopers
+All stats are 2D accept:
+-Blaster 4D
+-Dodge 4D
+-Brawling parry 4D
+-Brawling 3D
+Move: 10
+Stormtrooper Armor (+2D physical, +1D energy, -1D to Dex and related skills)
+Blaster Rifle (DL-11) 5D
+Blaster Pistol 4D
+
+Imperial Army Troopers
+Dex 3D
+-Blaster 4D+1
+-Dodge 4D+1
+-Grenade 3D+2
+-Vehicle blasters 3D+2
+Knowledge 1D+1
+-Survival 2D+1
+Mechanical 1D+1
+-Repulsorlift operation 2D+1
+Perception 2D
+Strength 3D+1
+-Brawling 4D+1
+Technical 1D
+Move: 10
+Blaster rifle (5D)
+Field armor and helmet (+1D physical, +2D energy)
+Grenades (5D)
+Helmet, comlink, survival gear, utility belt with supplies
+
+Imperial Pilot
+All stats are 2D accept:
+*Dex 2D+1
+-Blaster 3D+1
+-Dodge 3D+1
+*Knowledge 1D+1
+-Planetary systems 2D+1
+-Survival 2D+1
+-Value 2D+1
+*Mechanical 3D
+-Astrogation 4D
+-Capital ship gunnery 4D
+-Capital ship piloting 5D
+-Capital ship shields 4D
+-Communications 3D+1
+-Sensors 3D+1
+-Space transports 4D
+-Hide 3D
+-Investigation 3D
+-Sneak 3D
+-Climbing jumping 3D
+-Stamina 3D+1
+*Technical 1D+1
+-Capital ship repair 3D+1
+-Capital ship weapons repair 2D+1
+-Computer programing/repair 2D+1
+Move: 10
+Blaster pistol (4D)
+Flight suit, navigational computer link-up helmet (internal com-link +1 to sensors), survival gear.
+
+TIE Fighter Pilot
+All stats are 2D accept:
+*Dex 2D+1
+-Blaster 4D+1
+-Dodge 4D+1
+-Planetary systems 3D
+*Mechanical 4D
+-Sensors 4D+2
+-Starfighter piloting 6D
+-Starship gunnery 5D
+*perception 3D
+-Command 4D
+-Search 4D
+*Strength 3D
+-Stamina 4D
+-Computer programing/repair 3D+1
+-Starfighter repair 5D
+Move: 10
+Blaster pistol (4D)
+Navigation link-up helmet (internal comlink +1D to sensors), high gravity stress flight suit with life support equipment, one week emergency rations, survival gear
+
+Imperial Navy Trooper
+*Dex 2D+1
+-Blaster 3D+1
+-Blaster: blaster rifle 4D+2
+-Brawling parry 3D+1
+-Dodge 3D+1
+-Grenade 3D+1
+-Melee combat 3D+1
+-Melee parry 3D+1
+-Running 3D+2
+*Knowledge 1D+1
+-Intimidation 2D+1
+-Streetwise 2D+1
+*Mechanical 1D+2
+-Repulsorlift operation 2D+2
+-Capital ship shields 2D+2
+*Perception 3D
+-Command 4D
+-Search 4D
+*Strength 2D+2
+-Brawling 4D+2
+-Stamina 3D+2
+*Technical 1D
+-Security 2D
+Move: 10
+Blast helmet (+1D to physical, +1D to energy)
+Blaster pistol (4D)
+Com-link
+
+Rebel Alliance Soldier
+All stats are 1D+2 except:
+*Dex 3D+2
+-Blaster 5D+2
+-Grenade 4D+2
+*Knowledge 1D
+*Strength 3D
+-Brawling 4D
+-Demotions 2D+2
+Move: 10
+Blaster pistol (4D)
+Grenades (5D)
+Macrobinoculars (+1D to search greater than 50 meters), comlink
+Blast vest (+1D physical, +1D energy)
+
+Rebel Pilot
+All stats are 2D except:
+-Blaster 4D
+-Dodge 3D
+*Knowledge 1D
+-Planetary systems 2D+2
+*Mechanical 3D
+-Starfighter piloting: X-wing 6D
+-Starship gunnery 4D
+*Perception 1D+2
+*Strength 2D+2
+-Computer programing/repair 3D
+Move: 10
+Blaster pistol (4D)
+Sealed flight suit, com-link
+
+Merchant
+All stats are 2D ecept:
+-Streetwise 2D+2
+-Repulsorlift operation 2D+1
+-Bargain 4D
+-Con 3D+2
+-Persuation 2D+2
+Move: 10
+Clothing, datapad (holding transaction records), 200 credits, various wares for sale
+
+Typical Thug
+Considered disposable, rely on numbers and intimidation, are easily routed
+All stats are 2D except:
+-Blaster 2D+1
+-Brawling parry 3D+1
+-Dodge 2D+2
+-Melee combat 3D
+-Melee parry 2D+2
+-Intimidation 3D+2
+-Streetwise 3D+2
+-Brawling 4D
+-Lifting 3D
+-Stamina 2D+2
+Move: 10
+Vibroblade (STR+1D)
+Blast vest (+1D physical, +1 energy), com-link

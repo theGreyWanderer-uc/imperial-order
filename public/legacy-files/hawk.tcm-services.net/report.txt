@@ -1,0 +1,64 @@
+These are example reports to aid new members in the layout of their reports. This is not a set layout, nor is the formal language necessary though it is preferred.
+
+First up is a example layout for reports. After that is the 'Dummy Report' - CPT Dummy's report based on the layout shown.
+
+
+[Example Report Layout for Hawk Squadron Members]
+
+[Report Begins]
+
+Sir/Ma'am,
+          New items, activities, events, etc.
+
+Ongoing activities, events, projects, etc.
+
+Old items, activites, events, projects, etc. [Mainly confirming completion, etc.]
+
+Other items of interest, etc.
+
+<salute>
+
+RANK Name
+Details [Optional]
+RANK/FM Callsign/ESD Leviathan/Hawk X-Y
+{MED} {MED} [IOBat-X/Y] [IDEV:XX|Y]
+---
+Other Details [Optional]
+
+[Report Ends]
+
+
+
+[Dummy Report]
+
+[Report Begins]
+
+Sir,
+    I have applyed for an Assistant position in the Morale Office.
+
+I am continuing with IDEV HTML 2 studies and hope to be finished by next week.
+
+My biography and character sheet are now complete. I have attached them for you to check.
+
+If you need any help with the new recruits, let me know.
+
+<salute>
+
+CPT Crash 'Test' Dummy
+Imperial Officer
+Member of Hawk Squadron
+CPT/FM Test/ESD Leviathan/Hawk 1-4
+---
+crash@dummy.com
+http://www.dummy.com
+
+[Alternative Report End]
+
+<salute>
+
+CPT Crash Dummy
+CPT/FM Test/ESD Leviathan/Hawk 1-4
+
+[Report Ends]
+
+ 

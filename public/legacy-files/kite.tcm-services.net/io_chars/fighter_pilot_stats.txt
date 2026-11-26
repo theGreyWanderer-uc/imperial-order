@@ -1,0 +1,47 @@
+A TIE Pilot's Skills after Graduation
+
+The numbers you see after an attribute is the minimum score that attribute must have,
+and a char may add dice if his/her total attribute score does not excead 18D.  The 
+numbers after the skills are what the players have learned in their training.  They 
+must have these skills.  All the other skills may be chosen by the player to reflect
+what he knew before his training to a max of 32.  He may then add his 7D in all his 
+skills except he/she may not excead the limit of 6D in one such skill. The equipment listed 
+is the issued equipment and he/she must have this equipement when sent on a mission.  
+Any more equipment will be issued depending on the their mission objectives.
+
+
+------------------------------------------------------
+Imperial TIE Pilot:
+
+Dexterity:
+Blaster:
+Dodge:
+
+Knowledge:
+Planatery Systems:
+Survival:
+
+Mechanical:
+Astrogation:
+Communications:
+Sensors:
+Starfighter Piloting:
+Starship Gunnery:
+
+Perception:
+Command:
+
+Strength:
+Stamina:
+
+Technical:
+Starfighter Repair:
+
+Equipement:
+Blaster pistol (4D)
+Navigation link-up helmet (internal comlink, +1D to sensors)
+Blast Vest (and Helmet +1D Physical, +1D Energy)
+High Gravity Stress Flight Suit with life support equipment
+One week emergency rations
+Survival gear
+Duty and Cerimonial Uniforms

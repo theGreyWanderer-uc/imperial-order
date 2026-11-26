@@ -1,0 +1,142 @@
+File name: DiceScriptTut.txt
+
+Contents: How to configure the IOmIRC Skills script for RPG
+
+Revision date: December 1, 2003
+
+=======================================================
+How to configure the dice script
+=======================================================
+Filename: DiceScriptTut.txt
+Author: Dami Casan
+Date: Dec 1, 2003
+Version: 1
+=======================================================
+
+Welcome the Dice Scripts mini tutorial. My name is Dami Casan and I will 
+help guide you through the basics of how to you use your characters skills in 
+real time RPG situations. First if you have not downloaded the IRC you can get it here 
+(http://idev.tcm-services.net/max/iomirc/downloads.htm). IRC is very important to an RPG player, it is here where you can interact with fellow members of the RPG platform in real time (IE: chat). After you have downloaded the IRC and created your character sheet, you are ready to learn the dice script. The dice script is another crucial part in an RPG player’s career, with it your characters skills can be used and experience gained. 
+      When you have opened an IRC channel (preferably in Warbird) you may right click to open the options to 
+edit IRC info but also you can locate and open the "star wars dice skills" sub window. 
+from here I will take you on a step by step process in allocating your data from your 
+character sheet to you dice skills script.
+
+-------------------------------- 
+Step 1
+--------------------------------
+
+Locate the dice skills sub-window by right clicking in the center part of an 
+non-public channel and scrolling to the last category titled "star wars dice skills".
+ 
+----------------------------------
+Step 2
+----------------------------------
+
+Open the "star wars dice skills" sub-window by either clicking on it or moving 
+your cursor over it
+ 
+-Now that you have located the dice skills window you should be seeing another sub-window that lists the following abilities:
+-------------------
+Config                >
+-------------------
+Basic                  >
+Dexterity             >
+Knowledge         >
+Mechanical          >
+Perception           >
+Strength               >
+Technical             >
+-------------------
+Custom Roll      
+-------------------
+About            
+-------------------
+Help             
+-------------------
+Clear skill values
+Uninstall
+-------------------
+ 
+-------------------------------------
+Step 3
+-------------------------------------
+
+As you recognize that these abilities counter replicate your own, you may 
+now click or move your cursor on config.
+ 
+-The config will help you put the D value scores from your character sheet in their 
+proper places.
+
+------------------------------------- 
+Step 4
+-------------------------------------
+
+Now that you have located the config sub-window the following categories should 
+appear in the next sub-window:
+
+Colour               >
+-------------------
+Basic                 >  
+Dexterity            > 
+Knowledge        > 
+Mechanical        >
+Perception         >
+Strength             > 
+Technical           >
+-------------------
+ 
+-------------------------------------
+Step 5
+-------------------------------------
+
+Your first option is colour in which you are given the options:
+---------
+Blue
+Green
+Orange
+Red
+---------
+-the only purpose for this option is to choose what color your rolls come out as
+ 
+-------------------------------------
+Step 6
+-------------------------------------
+
+After you have chosen a suitable color for your needs you will choose the basic 
+category either by clicking on it or moving your cursor over it. Then you will see
+all of the abilities once again but now you can input your characters ability data, you 
+do this by clicking on category labeled "Dexterity" when you have clicked on it you will 
+be asked how many (# dice for Dexterity) then you will input the same ability number on
+your character sheet, and press "OK". Then you will be asked for the (# of pips), being that you are a cadet you will have no pips as of yet, so DO NOT input any number, leave it blank and press "OK". 
+ 
+-Continue inputting your data for the rest of the abilities in the same manner,
+and when you are finished continue on to step 7.
+ 
+-------------------------------------
+Step 7
+-------------------------------------
+
+After inputting all of you basic ability data you are now ready to begin imputting 
+your skill data, very much like the basic ability data before. This time after opening the config
+you will proceed to the "Dexterity" category, upon doing this a complete list of every skill 
+under the Dexterity ability will appear. only input data for the Dex skills that you have
+selected on your character sheet which include the mandatory ones. To input skill data click on a skill that you have chosen on your character sheet. (IE: Blaster, Dodge, etc...) then once again you will be asked the # of dice and you will put the needed information, and like before you will be asked the # of pips, yet again you will NOT input any data, leave it alone and hit "OK".
+ 
+-Continue imputting your data for the rest of the skills in the same manner,
+and when you are finished double check on all of your data inputs. 
+ 
+-------------------------------------
+Step 8
+-------------------------------------
+To use your new skills just right click on the channel window, select the right skill, from the list below config. (IE: Dexterity now a any of your skills under that ability will 
+be shown in black with a D# next to it). Now Click on the skill "Blaster" 
+Unless you require dice or pip modifications (your GM will indicate them when/if necessary)  when you are asked about "dice mod" just leave it blank ant press "OK", the next question will be concerning 
+"pip mod" once again you will just leave it blank and press "OK". After doing this you will 
+see your blaster action in the channel screen in the color you selected, followed by a dice roll
+and a total. Now test this with all of your other skills and you have completed the dice skills
+script mini tutorial. Good luck.
+
+===============================================================
+END TUTORIAL
+===============================================================

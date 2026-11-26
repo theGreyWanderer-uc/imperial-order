@@ -1,0 +1,83 @@
+Character Name: COL_Zeero_Stryker
+Type: Special Forces Pilot
+Gender: Male
+Species: Human (Naboo)
+Age: 21
+Height: 1.9 M
+Weight: 90 kg
+Physical Description: 
+Zeero has black hair in a pony tail, bright blue eyes, and that's about it. Otherwise he's a normal looking officer.
+
+Background:
+Zeero's parents were killed on Life Day by rioting Gungans when he was nine.  Him and his younger brother Cloud (known as Darth Cloud later) were saved from the murderous swamp dwellers by a young man named Cory.  Three months later, he left his brother behind at the palace to travel to Nar Shadaa. There, he worked for Cory's uncle, a big time smuggler.  During a raid by Stormtroopers on the smugglers apartment, young Zeero shot and killed six imperial troopers with a blaster before he was stunned.  From that point on, he was raised by the Empire to one day be a warrior.
+
+Personality:
+Despite being raised by the Empire for the majority of his life, Zeero still remains humorous and out going.  He hates anyone that doesn't look almost completely to a human, and sometimes resents droids.  Like everyone, he thinks Gettle is a fool :)
+
+
+
+Dexterity: 3D
+Blaster: 2D
+Brawling Parry: 
+Dodge: 1D
+Grenade: 
+Melee Combat:
+Melee Parry:
+Pick Pocket:
+Running:
+Throwing Weapons:
+
+Knowledge: 3D
+Bureaucracy: 3D
+Intimidation:
+Law Enforcement: 4D+1
+Scholar (Imperial Order): 3D+2
+Streetwise:
+Survival: 
+Tactics: 4D
+Willpower: 
+
+Mechanical:4D
+Astrogation: 
+Communications:
+Ground Vehicle Operations:
+Sensors:
+Starfighter Piloting: 2D
+Starship Gunnery: 2D
+Starship Shields:
+
+Perception: 2D
+Command: 
+Search: 
+Sneak: 
+
+Strength: 3D
+Brawling Parry: 
+Climbing/Jumping:
+Stamina: 
+
+Technical: 3D
+Armor Repair:
+Blaster Repair: 
+Computer Programing/repair: 
+Demolition:
+First Aid:
+Starfighter Repair:
+
+Move: 10
+Force Sensitive: No
+Force Points: 1
+Dark Side Points: 0
+Character Points: 5
+
+Credits:0 ics
+Equipement:
+Modified Scout Trooper armor +2 Phys and Energy  (Helmet contains tongue-activated comlink; 
+multi-Frequency Targeting and Acquisition System (MFTAS) +2D to ranged attacks when target 
+is moving more then 10 meters per round; Navigation computer Sight +1D to sensors; 
+Intagrated MacroBinoculars; +2D to perception cheaks in low visability situations;  
+Climat controlled body glove (allows operations in moderatly warm or cold climates;
+long range sensor, +2D to search.))light repeter blaster with flash supressor (6D of dam);
+Blaster pistol (4D of dam)
+Standard Dress and ceremonial Uniforms.
+Katana (2D of Dam). 4 Throwing Blades (1D of Dam)

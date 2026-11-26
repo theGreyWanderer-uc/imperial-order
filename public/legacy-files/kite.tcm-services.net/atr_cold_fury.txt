@@ -1,0 +1,58 @@
+ATR "Cold Fury" (Property of Kite Squadron)
+Donated by: COL Gettleburger
+
+Name/Model: Gamma Class ATR-6 Assault Transport  (ATR)
+Designer/Manufacturer: KonGar Ship Works
+Combat Designation: Heavy Assault Transport
+Scale: Starfighter Scale
+Length: 45 Metres
+Crew: 15 (Pilot, Co-pilot, 13 Gunners)
+Skeleton Crew: 2
+Troop Capacity: 40 Troops
+Cost of Craft: Please don't ask, it brings back bad memories...
+
+Nav Computer: YES
+Sublight Speed: 5SU (65 MGLT)
+Hyperdrive Rating: Class 1
+Hyperdrive Backup: Class 10
+Atmospheric Speed: 850 kph
+Manoeuvrability: 2D
+Pilot Skill: Space Transport
+
+Cargo Capacity: 2 Cargo Units (ITF)
+Consumables: 2 months
+
+Weapons
+
+4 Taim & Bak H6 Turbolasers
+*Crew: 2 Gunners per cannon
+*Skill: Starship Gunnery
+*Fire Control: 3D
+*Space Range: 3-15/35/75 Space Units
+*Atmospheric Range: 300 metres-1.5 km/3.5 km/7.5 km
+*Damage: 4D+2
+
+2 Armek SW-3 Ion Cannons
+*Crew: 2 Gunners per cannon
+*Skill: Starship Gunnery
+*Fire Control: 3D
+*Space Range: 1-5/15/30 Space Units
+*Atmospheric Range: 2-10/30/60 km
+*Damage: 3D
+
+2 Krupx MG7 Proton Torpedo Launchers (4 Torpedoes each)
+*Crew: 1 Gunner
+*Skill: Missle Weapons
+*Scale: Starfighter
+*Fire Control: 2D
+*Space Range: 1/3/7 Space Units
+*Atmospheric Range: 50-100/300/700 Metres
+*Damage: 9D
+
+Sensors
+Passive: 0D (20SU)
+Scan: 1D+1 (40SU)
+Search: 2D+1 (80SU)
+Focus: 3D (4SU)
+
+Shields/Hull Rating: Shields 2D (100 SBD). Hull 4D (50 RU)

@@ -1,0 +1,444 @@
+/*
+ * ICIS design tokens. Components read only these custom properties.
+ * Every theme redefines the complete material/trace set so nested
+ * providers never inherit a parent's colours by accident.
+ */
+.icis,
+.icis[data-icis-theme="imperial"] {
+  /* Ground behind panels */
+  --icis-ground: #0b0c0d;
+
+  /* Bezel metal (outer housings) */
+  --icis-bezel: #8e9194;
+  --icis-bezel-hi: #b9bcbf;
+  --icis-bezel-lo: #5e6164;
+  --icis-bezel-edge: #26282a;
+  --icis-ink: #121314; /* engraved labels on bezel */
+  --icis-ink-emboss: rgb(255 255 255 / 0.35);
+
+  /* Recessed black plates and screens */
+  --icis-recess: #0e0f10;
+  --icis-recess-edge: #3a3c3f;
+  --icis-screen: #050505;
+  --icis-screen-ring: #151617;
+  --icis-trace: #ece6d2;
+  --icis-trace-strong: #fffaf0;
+  --icis-trace-dim: rgb(236 230 210 / 0.32);
+  --icis-trace-glow: rgb(236 230 210 / 0.22);
+  --icis-text: #ece6d2;
+  --icis-text-muted: #a39d8c;
+
+  /* Physical lamps and their legible foregrounds */
+  --icis-lamp-red: #e1251b;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #1d3fae;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #f3c623;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #ece8dc;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #3bd16f;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #c9a227;
+
+  /* Data states */
+  --icis-state-nominal: var(--icis-trace);
+  --icis-state-caution: #f3c623;
+  --icis-state-critical: #ff4433;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #6b675c;
+
+  --icis-focus: #f3c623;
+}
+
+.icis[data-icis-theme="holo"] {
+  --icis-ground: #05070c;
+  --icis-bezel: #7d838a;
+  --icis-bezel-hi: #aab1b8;
+  --icis-bezel-lo: #50555b;
+  --icis-bezel-edge: #1d2024;
+  --icis-ink: #0c0e11;
+  --icis-ink-emboss: rgb(255 255 255 / 0.3);
+  --icis-recess: #070a12;
+  --icis-recess-edge: #2c3446;
+  --icis-screen: #02040a;
+  --icis-screen-ring: #10131a;
+  --icis-trace: #6f8cff;
+  --icis-trace-strong: #c9d5ff;
+  --icis-trace-dim: rgb(111 140 255 / 0.32);
+  --icis-trace-glow: rgb(111 140 255 / 0.35);
+  --icis-text: #c9d5ff;
+  --icis-text-muted: #8494c8;
+  --icis-lamp-red: #e1251b;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #3a5cff;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #f3c623;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #dfe6ff;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #3bd16f;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #c9a227;
+  --icis-state-nominal: var(--icis-trace-strong);
+  --icis-state-caution: #f3c623;
+  --icis-state-critical: #ff4433;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #4f5878;
+  --icis-focus: #c9d5ff;
+}
+
+.icis[data-icis-theme="alert"] {
+  --icis-ground: #0a0505;
+  --icis-bezel: #5d5f62;
+  --icis-bezel-hi: #808386;
+  --icis-bezel-lo: #3c3e40;
+  --icis-bezel-edge: #141516;
+  --icis-ink: #050505;
+  --icis-ink-emboss: rgb(255 255 255 / 0.22);
+  --icis-recess: #0d0606;
+  --icis-recess-edge: #3d2422;
+  --icis-screen: #070202;
+  --icis-screen-ring: #170c0b;
+  --icis-trace: #ff4a3d;
+  --icis-trace-strong: #ffb4aa;
+  --icis-trace-dim: rgb(255 74 61 / 0.32);
+  --icis-trace-glow: rgb(255 74 61 / 0.35);
+  --icis-text: #ffd2cb;
+  --icis-text-muted: #c08a82;
+  --icis-lamp-red: #ff2a1d;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #1d3fae;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #f3c623;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #ece8dc;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #3bd16f;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #c9a227;
+  --icis-state-nominal: var(--icis-trace-strong);
+  --icis-state-caution: #f3c623;
+  --icis-state-critical: #ff2a1d;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #6e4a46;
+  --icis-focus: #f3c623;
+}
+
+.icis[data-icis-theme="obsidian"] {
+  --icis-ground: #000;
+  --icis-bezel: #1c1d1f;
+  --icis-bezel-hi: #3a3c40;
+  --icis-bezel-lo: #0d0d0e;
+  --icis-bezel-edge: #000;
+  --icis-ink: #c4bda8; /* light engraving on black lacquer */
+  --icis-ink-emboss: rgb(0 0 0 / 0.6);
+  --icis-recess: #060606;
+  --icis-recess-edge: #2a2b2d;
+  --icis-screen: #020202;
+  --icis-screen-ring: #0c0c0d;
+  --icis-trace: #cfc7ad;
+  --icis-trace-strong: #f4eedb;
+  --icis-trace-dim: rgb(207 199 173 / 0.3);
+  --icis-trace-glow: rgb(207 199 173 / 0.18);
+  --icis-text: #ddd6c0;
+  --icis-text-muted: #948e7c;
+  --icis-lamp-red: #d4231a;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #2347c0;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #e8bb1e;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #ddd6c0;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #38c467;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #b8922a;
+  --icis-state-nominal: var(--icis-trace);
+  --icis-state-caution: #e8bb1e;
+  --icis-state-critical: #ff4433;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #5d5a50;
+  --icis-focus: #e8bb1e;
+}
+
+/* Obsidian materials with the Holo trace set */
+.icis[data-icis-theme="obsidian-holo"] {
+  --icis-ground: #000;
+  --icis-bezel: #1b1c20;
+  --icis-bezel-hi: #383b43;
+  --icis-bezel-lo: #0c0d0f;
+  --icis-bezel-edge: #000;
+  --icis-ink: #b4c0e4; /* cool engraving on black lacquer */
+  --icis-ink-emboss: rgb(0 0 0 / 0.6);
+  --icis-recess: #04060c;
+  --icis-recess-edge: #262c3c;
+  --icis-screen: #01030a;
+  --icis-screen-ring: #0b0c10;
+  --icis-trace: #6f8cff;
+  --icis-trace-strong: #c9d5ff;
+  --icis-trace-dim: rgb(111 140 255 / 0.32);
+  --icis-trace-glow: rgb(111 140 255 / 0.35);
+  --icis-text: #c9d5ff;
+  --icis-text-muted: #8494c8;
+  --icis-lamp-red: #d4231a;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #3a5cff;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #e8bb1e;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #dfe6ff;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #38c467;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #b8922a;
+  --icis-state-nominal: var(--icis-trace-strong);
+  --icis-state-caution: #e8bb1e;
+  --icis-state-critical: #ff4433;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #4f5878;
+  --icis-focus: #c9d5ff;
+}
+
+/* Obsidian materials with the Alert trace set */
+.icis[data-icis-theme="obsidian-alert"] {
+  --icis-ground: #000;
+  --icis-bezel: #1e1a1a;
+  --icis-bezel-hi: #3e3534;
+  --icis-bezel-lo: #0e0b0b;
+  --icis-bezel-edge: #000;
+  --icis-ink: #dcb4ac; /* warm engraving on black lacquer */
+  --icis-ink-emboss: rgb(0 0 0 / 0.6);
+  --icis-recess: #0a0404;
+  --icis-recess-edge: #3a2220;
+  --icis-screen: #050101;
+  --icis-screen-ring: #0e0909;
+  --icis-trace: #ff4a3d;
+  --icis-trace-strong: #ffb4aa;
+  --icis-trace-dim: rgb(255 74 61 / 0.32);
+  --icis-trace-glow: rgb(255 74 61 / 0.35);
+  --icis-text: #ffd2cb;
+  --icis-text-muted: #c08a82;
+  --icis-lamp-red: #ff2a1d;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #2347c0;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #e8bb1e;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #ddd6c0;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #38c467;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #b8922a;
+  --icis-state-nominal: var(--icis-trace-strong);
+  --icis-state-caution: #e8bb1e;
+  --icis-state-critical: #ff2a1d;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #6e4a46;
+  --icis-focus: #e8bb1e;
+}
+
+/* Minimal: flat graphite panels with hairline edges, no chamfers or screws */
+.icis[data-icis-theme="minimal"] {
+  --icis-ground: #08090a;
+  --icis-bezel: #111214;
+  --icis-bezel-hi: #24262a;
+  --icis-bezel-lo: #0c0d0e;
+  --icis-bezel-edge: #2c2e32; /* doubles as the panel hairline */
+  --icis-ink: #c8c2ae; /* light labels on flat graphite */
+  --icis-ink-emboss: transparent;
+  --icis-recess: #0a0b0c;
+  --icis-recess-edge: #26282c;
+  --icis-screen: #050606;
+  --icis-screen-ring: #2c2e32;
+  --icis-trace: #e4dec9;
+  --icis-trace-strong: #fbf7ea;
+  --icis-trace-dim: rgb(228 222 201 / 0.3);
+  --icis-trace-glow: rgb(228 222 201 / 0.12);
+  --icis-text: #e4dec9;
+  --icis-text-muted: #9c9682;
+  --icis-lamp-red: #e1251b;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #2a4cc4;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #f3c623;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #e4dec9;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #3bd16f;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #c9a227;
+  --icis-state-nominal: var(--icis-trace);
+  --icis-state-caution: #f3c623;
+  --icis-state-critical: #ff4433;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #625e53;
+  --icis-focus: #f3c623;
+}
+
+/* Minimal frame with the Holo trace set */
+.icis[data-icis-theme="minimal-holo"] {
+  --icis-ground: #06080c;
+  --icis-bezel: #0f1116;
+  --icis-bezel-hi: #222632;
+  --icis-bezel-lo: #0a0c10;
+  --icis-bezel-edge: #283048;
+  --icis-ink: #b4c0e4;
+  --icis-ink-emboss: transparent;
+  --icis-recess: #080a10;
+  --icis-recess-edge: #242b3e;
+  --icis-screen: #03050a;
+  --icis-screen-ring: #283048;
+  --icis-trace: #6f8cff;
+  --icis-trace-strong: #c9d5ff;
+  --icis-trace-dim: rgb(111 140 255 / 0.32);
+  --icis-trace-glow: rgb(111 140 255 / 0.25);
+  --icis-text: #c9d5ff;
+  --icis-text-muted: #8494c8;
+  --icis-lamp-red: #e1251b;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #3a5cff;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #f3c623;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #dfe6ff;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #3bd16f;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #c9a227;
+  --icis-state-nominal: var(--icis-trace-strong);
+  --icis-state-caution: #f3c623;
+  --icis-state-critical: #ff4433;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #4f5878;
+  --icis-focus: #c9d5ff;
+}
+
+/* Minimal frame with the Alert trace set */
+.icis[data-icis-theme="minimal-alert"] {
+  --icis-ground: #0a0606;
+  --icis-bezel: #141010;
+  --icis-bezel-hi: #2c2322;
+  --icis-bezel-lo: #0e0a0a;
+  --icis-bezel-edge: #3d2624;
+  --icis-ink: #dcb4ac;
+  --icis-ink-emboss: transparent;
+  --icis-recess: #0c0707;
+  --icis-recess-edge: #36211f;
+  --icis-screen: #070303;
+  --icis-screen-ring: #3d2624;
+  --icis-trace: #ff4a3d;
+  --icis-trace-strong: #ffb4aa;
+  --icis-trace-dim: rgb(255 74 61 / 0.32);
+  --icis-trace-glow: rgb(255 74 61 / 0.25);
+  --icis-text: #ffd2cb;
+  --icis-text-muted: #c08a82;
+  --icis-lamp-red: #ff2a1d;
+  --icis-lamp-red-fg: #000;
+  --icis-lamp-blue: #2347c0;
+  --icis-lamp-blue-fg: #fff;
+  --icis-lamp-yellow: #f3c623;
+  --icis-lamp-yellow-fg: #000;
+  --icis-lamp-white: #ece8dc;
+  --icis-lamp-white-fg: #000;
+  --icis-lamp-green: #3bd16f;
+  --icis-lamp-green-fg: #000;
+  --icis-gold: #c9a227;
+  --icis-state-nominal: var(--icis-trace-strong);
+  --icis-state-caution: #f3c623;
+  --icis-state-critical: #ff2a1d;
+  --icis-state-stale: var(--icis-trace-dim);
+  --icis-state-offline: #6e4a46;
+  --icis-focus: #f3c623;
+}
+
+/* Minimal frame finish, shared by all three Minimal colourings: square,
+   flat and hairline-edged. The attribute selectors outrank the shared
+   .icis defaults below and apply only to their own provider. */
+.icis[data-icis-theme="minimal"],
+.icis[data-icis-theme="minimal-holo"],
+.icis[data-icis-theme="minimal-alert"] {
+  --icis-chamfer-sm: 0px;
+  --icis-chamfer-md: 0px;
+  --icis-chamfer-lg: 0px;
+  --icis-radius-plate: 0.2rem;
+  --icis-radius-screen: 0.3rem;
+  --icis-frame-edge: 1px;
+  --icis-frame-face: var(--icis-bezel);
+  --icis-frame-face-shadow: none;
+  --icis-frame-step: none;
+  --icis-frame-screws: none;
+  --icis-plate-shadow: inset 0 0 0 1px var(--icis-recess-edge);
+  --icis-plate-metal-face: var(--icis-bezel-hi);
+  --icis-plate-metal-shadow: inset 0 0 0 1px var(--icis-bezel-edge);
+  --icis-slot-shadow: inset 0 0 0 1px var(--icis-recess-edge);
+  --icis-lamp-bay-shadow: inset 0 0 0 1px var(--icis-recess-edge);
+  --icis-screen-ring-width: 1px;
+  --icis-screen-shadow: inset 0 0 1.5rem rgb(0 0 0 / 0.6);
+}
+
+/* Theme-independent geometry and typography */
+.icis {
+  --icis-chamfer-sm: 8px;
+  --icis-chamfer-md: 16px;
+  --icis-chamfer-lg: 28px;
+  --icis-radius-plate: 0.55rem;
+  --icis-radius-screen: 1.1rem;
+  --icis-gap: 1rem;
+  --icis-target: 2.75rem; /* minimum touch target */
+
+  /* Frame finish. These defaults are the chamfered, brushed hardware look;
+     the minimal theme flattens them. They reference colour tokens that
+     resolve on the same provider, so nested themes stay independent. */
+  --icis-frame-edge: 2px;
+  --icis-frame-face:
+    repeating-linear-gradient(
+      90deg,
+      rgb(255 255 255 / 0.025) 0 1px,
+      transparent 1px 3px
+    ),
+    linear-gradient(
+      160deg,
+      var(--icis-bezel-hi),
+      var(--icis-bezel) 38%,
+      var(--icis-bezel-lo)
+    );
+  --icis-frame-face-shadow:
+    inset 0 2px 0 rgb(255 255 255 / 0.3), inset 0 -3px 0 rgb(0 0 0 / 0.35);
+  --icis-frame-step:
+    inset 0 0 0 1px rgb(0 0 0 / 0.28), inset 0 0 0 2px rgb(255 255 255 / 0.12);
+  --icis-frame-screws: block;
+  --icis-plate-shadow:
+    inset 0 3px 8px rgb(0 0 0 / 0.75), 0 0 0 2px var(--icis-bezel-lo),
+    0 1px 0 2px rgb(255 255 255 / 0.18);
+  --icis-plate-metal-face: linear-gradient(
+    170deg,
+    var(--icis-bezel-hi),
+    var(--icis-bezel) 45%,
+    var(--icis-bezel-lo)
+  );
+  --icis-plate-metal-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35), 0 0 0 1px var(--icis-bezel-edge),
+    0 3px 6px rgb(0 0 0 / 0.45);
+  --icis-slot-shadow:
+    inset 0 2px 5px rgb(0 0 0 / 0.8), 0 0 0 2px var(--icis-bezel-lo);
+  --icis-lamp-bay-shadow:
+    inset 0 3px 8px rgb(0 0 0 / 0.75), 0 0 0 2px var(--icis-bezel-lo);
+  --icis-screen-ring-width: 0.55rem;
+  --icis-screen-shadow:
+    inset 0 0 2.5rem rgb(0 0 0 / 0.95), inset 0 0 0 1px rgb(255 255 255 / 0.06),
+    0 0 0 2px var(--icis-bezel-edge), 0 1px 0 2px rgb(255 255 255 / 0.2);
+
+  --icis-font-display:
+    "Oxanium Variable", "Oxanium", "Eurostile", "Bank Gothic", system-ui,
+    sans-serif;
+  --icis-font-mono:
+    "Share Tech Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  /* Optional display faces. Hosts register these families (docs/FONTS.md);
+     without them text falls back to the stacks above and stays readable. */
+  --icis-font-aurebesh: "ICIS Aurebesh", var(--icis-font-mono);
+  --icis-font-droid: "ICIS Droidobesh", var(--icis-font-mono);
+  --icis-font-numeric: "ICIS Numeric", var(--icis-font-mono);
+  --icis-font-symbols: "ICIS Symbols", var(--icis-font-mono);
+}

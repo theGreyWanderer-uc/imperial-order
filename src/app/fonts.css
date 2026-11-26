@@ -1,0 +1,40 @@
+/*
+ * Optional ICIS display faces, served from public/fonts/icis/ (synced from
+ * tgwICIS by `npm run icis:sync`). Components reference these families only
+ * through --icis-font-* tokens with readable fallbacks. These are user-supplied
+ * fan fonts whose licences have not been verified: see tgwICIS/docs/FONTS.md.
+ */
+@font-face {
+  font-family: "ICIS Aurebesh";
+  src: url("../../public/fonts/icis/Aurebesh.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "ICIS Droidobesh";
+  src: url("../../public/fonts/icis/DroidobeshDepot-Regular.otf")
+    format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "ICIS Numeric";
+  src: url("../../public/fonts/icis/AlmostThere-Numeric.otf") format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "ICIS Symbols";
+  src: url("../../public/fonts/icis/AttackPosition-Symbols.otf")
+    format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "ICIS Keycaps";
+  src: url("../../public/fonts/icis/AttackPosition-Buttons.otf")
+    format("opentype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "ICIS Keycaps Outer";
+  src: url("../../public/fonts/icis/AttackPosition-OuterButtons.otf")
+    format("opentype");
+  font-display: swap;
+}

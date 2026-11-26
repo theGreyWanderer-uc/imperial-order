@@ -1,0 +1,330 @@
+
+The ready room dissolves into the now familiar scene of Coruscant. COL_Wintermute and LT2_Iceman are sent to investigate accounts of a monster in the lower levels.
+
+[03:19] * COL_Wintermute gasps
+[03:19] (COL_Wintermute): Is it...
+[03:19] (COL_Wintermute): a TIGER!?!?!
+[03:20] (LT2_Iceman): nooooooooooo
+[03:20] * LT2_Iceman runs around in a small circle
+[03:20] * @BG_Ardellian slaps Gettle around with a large demo bag
+[03:20] (@BG_Ardellian): Shut it, you!
+[03:20] (COL_Wintermute): Owch! Guess not
+[03:20] * LT2_Iceman stops and gets behind the Colonel b4 getting slapped to
+[03:21] (@BG_Ardellian): Please roll initiative to start your adventures in the lower, dingier, slimier levels of Coruscant. It'll start with attempting to steal a speeder to go down into the lower levels.
+[03:21] (COL_Wintermute): lol alright
+[03:22] (COL_Wintermute): ooc oh sorry
+[03:22] (LT2_Iceman): ---lol
+[03:22] (COL_Wintermute): --- i thought I was in PM for a sec, my bad
+[03:23] (@BG_Ardellian): ::ooc: Get on with it, ladies... If you don't have a dice script, let me know
+[03:23] (COL_Wintermute): ooc Mine don't work =P
+[03:23] (LT2_Iceman): ---eh, i got one---
+[03:24] (COL_Wintermute): ooc Initiative = ?
+[03:24] (@BG_Ardellian): ::ooc: For initiative, roll perception
+[03:24] (@BG_Ardellian): BG_Ardellian: Perception
+[03:24] (@BG_Ardellian): 3D Roll: 4 4 3  Total: 10
+[03:24] (COL_Wintermute): -- 'swhat I thought
+[03:25] (@BG_Ardellian): ::ooc: That's yours, Gettz
+[03:25] (COL_Wintermute): ooc - I have 3d on per?
+[03:25] (COL_Wintermute): ooc where did that come from o.O
+[03:25] (@BG_Ardellian): ::ooc: What do you have in perc?
+[03:25] (LT2_Iceman): LT2_Iceman: Perception
+[03:25] (LT2_Iceman): 2D Roll: 4 4  Total: 8
+[03:25] (COL_Wintermute): ooc 2 :P
+[03:25] (COL_Wintermute): COL_Wintermute: Perception
+[03:25] (COL_Wintermute): 2D (dice modifier: 0) (pips modifier: 0) Roll: 4 3  Total: 7
+[03:26] (COL_Wintermute): ooc it worked o.O
+[03:26] (@BG_Ardellian): ::ooc: *bites gettle* It works, foo
+[03:26] (@BG_Ardellian): Iceman is going to attempt to steal a speeder! Lucky him.
+[03:26] (LT2_Iceman): ---yay
+[03:27] (@BG_Ardellian): ::ooc: *grin*
+[03:27] * LT2_Iceman creeps behind some guy asleep on his speeder
+[03:28] (LT2_Iceman): --- evil grin :(
+[03:29] * LT2_Iceman gets his heavy blaster out and tries knocking the guy hard in the head with it
+[03:29] (@BG_Ardellian): ::ooc: Feel free to roll either Streetwise, Brawling or something like that
+[03:29] (LT2_Iceman): LT2_Iceman: Brawling
+[03:29] (LT2_Iceman): 2D+1 Roll: 3 2 +1  Total: 6
+[03:29] (LT2_Iceman): ---aint got streetwise :(
+[03:30] (LT2_Iceman): ---i'm tryin to steal us a speeder
+[03:30] (COL_Wintermute): ooc welcome davis
+[03:30] (@BG_Ardellian): Iceman knocks the guy on the head and doesn't knock him out. Fortunatly, it's the rebound that knocks the dude out as he turns to yell.
+[03:31] * LT2_Iceman kicks the guy off the speeder and commisions it
+[03:32] (LT2_Iceman): ---do i need to reroll brawling?
+[03:32] (@BG_Ardellian): ::ooc: No, the dude whacked his head against the side of his speeder and knocked himself out
+[03:33] (LT2_Iceman): ---alrighty
+[03:33] * LT2_Iceman rides it back to Colonel wintermute and the rest
+[03:33] * COL_Wintermute waves hello
+
+The team is now equiped with a landspeeder. But oh, no! Look, it's Davis... Is he gonna try and stop them?
+
+[03:33] * LT2_Iceman waves back "Here ya go sir"
+[03:35] * LT2_Iceman lands near The colonel
+
+Davis hops in the speeder as well. Come on, chop chop :)
+
+[03:36] (LT1_Davis): dido :)
+[03:36] (LT2_Iceman): dont mind if i drive do ya? ^^
+[03:37] * COL_Wintermute jumps on the speeder
+[03:37] (LT1_Davis): davis hops over the edge of the speeder and lands into the hind seats sinking down into the cushions and pushes himself to sit in the chair straight and shrugs his shoulders I don't see why not
+[03:37] (LT2_Iceman): Everyone ready?
+[03:37] (COL_Wintermute): Yep
+[03:37] * LT2_Iceman kicks it into high gear and barrels down toward the lower levels
+[03:38] (LT1_Davis): Aye
+[03:39] (@BG_Ardellian): ::ooc: Feel free to roll your piloting skillz
+[03:39] (LT2_Iceman): LT2_Iceman: Astrogation
+[03:39] (LT2_Iceman): 3D+1 Roll: 4 5 5 +1  Total: 15
+[03:40] (LT2_Iceman): ---eh, sorry, if i'm slow with rolling dice, i havent had much practice with it, but i'm learning
+[03:40] (@BG_Ardellian): ::ooc: Erm... More like Ground Vehicle operations
+[03:41] (LT2_Iceman): ---oops, then i aint got it :( guess i gotta let someone else drive
+[03:41] (LT1_Davis): ----roll your mechanical attribute then
+[03:41] (@BG_Ardellian): ::ooc: Yeah, what he said :)
+[03:42] (COL_Wintermute): --- yes
+[03:42] (LT2_Iceman): LT2_Iceman: Mechanical
+[03:42] (LT2_Iceman): 3D Roll: 5 2 4  Total: 11
+[03:42] (LT2_Iceman): ---alrighty, so if i aint got a specialty for the thing i just role the basic, right?
+[03:42] (@BG_Ardellian): ::ooc: Ayup
+[03:42] (COL_Wintermute): --- yep
+[03:43] (LT2_Iceman): ---alrighty, now i got the hang of this :)
+
+The speeder lifts off with a shudder. Not bad for a novice. Iceman then points it towards the lower levels and down they go.
+
+[03:44] (LT1_Davis): his right leg is lifted up and crossed over the left and his gaze shifted and roamed around them following the speeders in the sky as the zoomed by therre own and shifted his gaze to the other officers So why are we down here exactlly?
+[03:44] (COL_Wintermute): whee and off we go!
+[03:44] (COL_Wintermute): Well, actually
+[03:44] (LT2_Iceman): Eh, some kind of monster report, sir.
+[03:44] (COL_Wintermute): We here to kill a tige---, er monster
+[03:45] (LT1_Davis): Some kind of tige er monster he grinned at gettle and smirked teasing him a bit and nodded his head Ahhh a monster I see must be nothing then or something simple if there just sending 3 people he gave a shrugger and reached down to his hip to check and see if his blaster pistol was present
+[03:47] (LT2_Iceman): Heh, i hope it aint much of anything :|
+
+Iceman lands the speeder with a lound THUD! on a conveniently placed landing pad
+
+[03:48] (COL_Wintermute): pansy :)
+[03:48] (LT2_Iceman): Err...Thank ya for riding Ice express, dont slip and fall on the way out!
+[03:49] (LT1_Davis): he glanced down to the landing pad with the loud thud and shook his head and he peered over the edge You sure there's a landing pad under there to stand on after that thud?
+[03:50] (LT2_Iceman): Heh, i hope so :)
+[03:50] * LT2_Iceman gets off the speeder he stole
+
+A piece of paper flutters on the wind. There is writting on the paper and Gettle reaches out to catch it. (Roll Languages or Knowledge to read it)
+
+[03:52] (LT1_Davis): he stood up placing his foots upon the top of the speeder and pushes himself up hopping over the edge and onto the landing platform and takes a casual glance around around his surroundings And where is this monster at?
+[03:53] (COL_Wintermute): 4D (dice modifier: 0) (pips modifier: 0) Roll: 3 1 3 6  Total: 13
+
+Paper reads: Reports of a ... in lower Coru... Twi'lek bar
+
+[03:55] * LT2_Iceman looks over at The Colonel
+[03:55] (LT2_Iceman): Eh, what's the paper say, sir?
+[03:56] (COL_Wintermute): It says "Reports of a something in a lower coruscant Twi'lek bar"
+[03:56] (LT2_Iceman): Eh...then mebbe that is where the monster is, perhaps?
+[03:57] (COL_Wintermute): Maybe
+[03:57] (COL_Wintermute): Let's investigate!
+[03:57] (LT2_Iceman): yay...er...yes sir
+[03:57] (LT1_Davis): Lets see if I can comprehend the paper, that way we dont go running around on a wild goose chase eh?
+[03:57] (COL_Wintermute): --- ooc davis could you stop talking in colors ?
+[03:58] (LT1_Davis): ---its my script
+[03:58] (LT2_Iceman): eh, worth a try..
+[04:00] * COL_Wintermute hands the paper to davis
+[04:01] * LT1_Davis grasps the paper and takes a quick scan over the writing(someone wanna role for me since i dont have dice languages is at 6d+1 for me)
+[04:02] (@BG_Ardellian): BG_Ardellian: Languages
+[04:02] (@BG_Ardellian): 6D (pips modifier: 1) Roll: 5 5 5 3 3 3 +1  Total: 24
+[04:06] (LT2_Iceman): ---brb, gonna go grab a shower sine the rp has hit a realllly slow part
+[04:06] (LT1_Davis): ---*pokes perja to see if she's still awake*
+[04:06] (@BG_Ardellian): --- Just another ten minutes, Mom
+[04:08] (LT1_Davis): ---do I comprehend anything?
+[04:08] (@BG_Ardellian): ---*snores loudly*
+[04:08] (@BG_Ardellian): --- I dozed off, sorry. It's 3 am :)
+[04:08] (COL_Wintermute): --- *is drooling *
+[04:08] (LT1_Davis): ---why dont you go to sleep :)
+[04:09] (@BG_Ardellian): --- You know, I was asking myself that a minute ago
+[04:09] (COL_Wintermute): --- well let's get on with this shall we? :)
+
+Ok, so Davis has more success at reading the thing. "Reports of a monster in lower level Coruscant. Twi'lek dancer eaten near topless bar. Bring this page to get a free lapdance"
+
+[04:12] * COL_Wintermute is nonplussed
+[04:12] (COL_Wintermute): Well we already knew that and we've wasted like 10 minutes :P
+[04:13] * LT1_Davis nods and glances to the others "I tell you what, lets go to the bar after we find the monster alright" with a firm nod of his head the paper is folded and placed into his pocket "alright lets head to the (insert bar name on the page if there is one)
+[04:14] * COL_Wintermute heads off in the general direction of the bar...
+[04:15] * LT1_Davis follows suit and so does ice man
+[04:15] (COL_Wintermute): There's only one topless bar in lower coruscant with a half-eaten twi'lek dancer
+[04:15] (COL_Wintermute): And I know where it is!
+[04:16] * LT1_Davis shakes his head and chuckles "you would"
+[04:16] (COL_Wintermute): Which is exactly why I'm here *gives the lieutenant a 'look'*
+[04:16] * COL_Wintermute looks up and sees that the bar is there in front of them
+[04:18] (LT1_Davis): I guess ill let you have the free lap dance then
+
+'Lo and behold, it's a topless bar. Congrats boys. Now, do you have those IDs ready for the bouncer?
+
+[04:19] (LT2_Iceman): heh
+[04:20] (LT2_Iceman): welp, who's gonna go in first?
+[04:20] * COL_Wintermute takes the piece of paper and the initiative at the same time :P
+[04:20] * COL_Wintermute walks up the bouncer and hands the piece of paper to him
+[04:20] (LT1_Davis): well the Colonel knows the place the best, so why dont you go first
+[04:21] * LT2_Iceman follows the Colonel
+[04:21] (COL_Wintermute): *to the bouncer* Hey Bob, we're looking for this monster, see..and wondering if you could help us out
+[04:25] <LT2_Iceman> heh
+[04:25] <LT2_Iceman> welp, who's gonna go in first?
+[04:25] * COL_Wintermute takes the piece of paper and the initiative at the same time :P
+[04:25] * COL_Wintermute walks up the bouncer and hands the piece of paper to him
+[04:25] <LT1_Davis> well the Colonel knows the place the best, so why dont you go first
+[04:25] * LT2_Iceman follows the Colonel
+[04:25] <COL_Wintermute> *to the bouncer* Hey Bob, we're looking for this monster, see..and wondering if you could help us out
+[04:25] <LT2_Iceman> Heh, you know every Twi'lek in this bar Colonel? *he smirks
+[04:25] * COL_Wintermute turns around and 'accidently' pushes the lieutenant into the muck beside the walkway
+[04:24] (LT2_Iceman): LT2_Iceman: Dodge
+[04:24] (LT2_Iceman): 4D+2 Roll: 2 4 4 3 +2  Total: 15
+[04:24] (LT2_Iceman): ---hehe, wat';s ur strength?
+[04:24] (LT1_Davis): =---roll brawling gettle :)
+[04:24] (@Perja): ::ooc: What happenedù
+[04:24] (LT1_Davis): ---gettle is pushing ICe into the muck on the sidewalk
+[04:25] (@Perja): ::ooc: Uh, why?
+[04:25] (COL_Wintermute): ooc - dont worry about it
+
+The bouncer grunts and looks down at Gettle. "Oh... hello Gettle. I hope you're not looking to extend your credit. It's a little streched since your last birthday bash. Apart from that, go on right in, but you'll have to hand over real creds if you want anything this time"
+
+[04:25] * COL_Wintermute rolls his eyes and returns to the bouncer
+[04:25] * COL_Wintermute appears to think about it a moment
+[04:26] (COL_Wintermute): Oh, well, alright...these guys are with me as well
+[04:27] (LT2_Iceman): Eh, i guess we can go on in
+[04:28] (COL_Wintermute): yea...i guess so
+
+The bouncer raises an eyebrow and steps aside to let Gettle and his friends enter the bar. The door is quite high and there is a redish glow from all the nron signs above.
+
+[04:28] * COL_Wintermute walks in
+[04:28] * LT2_Iceman follows the Colonel
+[04:28] * LT1_Davis follows them in as well
+[04:28] (COL_Wintermute): ooc what do we see?
+[04:31] (LT2_Iceman): ---hmm
+[04:31] * COL_Wintermute plays a sound for perja in PM
+[04:32] (LT1_Davis): --ya guys think we should stop so perj can go to bed, since she's konked out on us once already?
+
+You see a normal stripper bar, with lots of half naked women. Gettle goes towards the bar and talks to the bar man. Iceman and Davis find Zeero underneath a table
+
+[04:33] (COL_Wintermute): ooc LOL
+[04:33] * LT2_Iceman runs over to Colonel Zeero and looks under the table "Eh, you alright sir?"
+[04:33] (COL_Wintermute): ooc Seems I'm not the only frequenter of the bar
+[04:33] (@BG_Ardellian): ::ooc: Zzz *snort* I'm... zzz... not....zzz... azzzzlleeep
+[04:33] * COL_Wintermute threatens to play the iomarch to perja :P
+[04:34] * LT1_Davis arches a brow and squats peering beneath the table and nods with a expression that has rrriiigggttt written all over it <mental thought>"and they wonder why i transfered out of Warbird"
+[04:34] (@BG_Ardellian): :: *threatens to get down and dirty on gettle*
+[04:34] * %COL_Zeero sits up and smiles at Iceman "Hello Lieutenant. Don't drink the whiskey here. I've been under this table.." He looks at his watch "Three days
+[04:34] (LT2_Iceman): Alrighty....sir...heh
+[04:35] (LT2_Iceman): need some help?
+[04:35] * @BG_Ardellian looks out from under another table. "Shhh... The bunnies'll hear ya"
+[04:36] (LT2_Iceman): Heh, wouldnt expect ya to be here, ma'am..
+[04:36] (@BG_Ardellian): I'm always here when there's action... I was looking for a monster, but all I found were these great big dust bunnies
+[04:36] (LT2_Iceman): Heh..
+[04:37] (MG_Hornet): hehe
+[04:37] * %COL_Zeero chuckles and crawls out
+[04:37] (@BG_Ardellian): BG_Ardellian: Persuasion
+[04:37] (@BG_Ardellian): 3D Roll: 5 5 5  Total: 15
+[04:37] (@BG_Ardellian): Honestly, I didn't come here for the booze
+[04:37] * @BG_Ardellian makes a convincing face and crawls out
+[04:38] * %COL_Zeero laughs "So...you're here for the women then Lily?"
+[04:38] * LT2_Iceman sorda smirks and looks around, seeing none of the dancers coming towards em
+[04:38] * MG_Hornet ducks for cover
+[04:38] * @BG_Ardellian pulls out her drawing book. "Yeah. Good poses. Specially the ones of the dancers all over you, Zeek"
+[04:39] * %COL_Zeero grins and nods "Yah. What can I say, the ladies love a man in uniform"
+[04:39] (@BG_Ardellian): Anyhow! We're off to hunt a monster! Gettle... Do you know anything?
+[04:39] * COL_Wintermute comes back from the barkeep
+[04:39] (COL_Wintermute): I have bad news
+[04:39] (COL_Wintermute): The monster is none other than...
+[04:39] (COL_Wintermute): A tiger!
+[04:40] (@BG_Ardellian): I thought it was a grue
+[04:40] * LT1_Davis raises his fingers and and wiggles them around in mock suspsense
+[04:40] (COL_Wintermute): *The strippers stop dancing, the waiter stops waiting tables, the customers stop going about their business to scream, "A TIGER? and run out screaming
+[04:40] (COL_Wintermute): *
+[04:40] (LT2_Iceman): Oh great..
+[04:41] * @BG_Ardellian looks at Gettle with a raised eyebrow
+[04:41] * %COL_Zeero sits up at the table he was sleeping under, slamming his fist down "Damn it, scared all the nice ladies away"
+[04:41] (@BG_Ardellian): Well at least, now we have seats again
+[04:41] * @BG_Ardellian sits down
+[04:42] * COL_Wintermute blinks at the british officers who have remained in the bar
+[04:42] (LT1_Davis): just what ive always wanted an empty bar
+[04:42] (COL_Wintermute): What are they doing in this univers...?
+[04:42] (COL_Wintermute): Anyhow
+[04:42] * COL_Wintermute sits down
+[04:42] * LT2_Iceman sits down at a table
+[04:42] (@BG_Ardellian): Moving on... THere is a loud GRRRRAAAAAAAAAAAARRRRRRRRRRRRR coming from under the podium
+[04:43] (LT2_Iceman): erm....uh oh O_o
+[04:43] * COL_Wintermute pulls out a really, really, big gun
+[04:43] * LT2_Iceman takes out his heavy blaster
+[04:43] * @BG_Ardellian gets the C4 she always has handy... What do you think a bra's for?
+[04:43] * %COL_Zeero draws his sword from it's sheath, smiling "Here kitty kitty kitty!"
+[04:44] * LT1_Davis draws his blaster pistol from his holster and glances to the podium
+[04:44] (COL_Wintermute): *automatically* A bra is for wearing over stormtrooper armor
+[04:44] (COL_Wintermute): Wait....
+[04:44] * COL_Wintermute shoots at the podium because theres nothing better to do
+[04:44] * LT2_Iceman laughs
+[04:44] (COL_Wintermute): 8D+2 (dice modifier: 0) (pips modifier: 0) Roll: 2 2 3 3 6 2 1 6 +2  Total: 27
+
+A tiger with a wooden leg pops out from underneath the podium
+
+The podium explodes. Luckily, the tiger wasn't in there anymore, so the action goes on
+
+[04:45] (COL_Wintermute): hooray! I got it!!
+[04:45] * LT2_Iceman fires at the tiger
+[04:45] (LT2_Iceman): LT2_Iceman: Blaster
+[04:45] (LT2_Iceman): 4D+2 Roll: 2 2 5 2 +2  Total: 13
+[04:46] (@BG_Ardellian): Gettle, you got a wooden podium
+[04:46] (COL_Wintermute): Thanks
+[04:46] (COL_Wintermute): I realized that
+[04:47] * %COL_Zeero claps
+[04:47] * LT1_Davis shoots the tiger?
+[04:47] (LT2_Iceman): ---erm....did i get it?
+[04:47] (LT1_Davis): LT1_Davis: 5D6 -- 1 2 6 5 3 -- Total: 17 Re-roll: 2
+[04:47] (LT1_Davis): ---bummer
+[04:47] (@BG_Ardellian): Iceman got the tiger's tail. Mad Tiger. NOT. GOOD
+[04:47] * COL_Wintermute gulps
+[04:48] * COL_Wintermute waits for perja's round..
+[04:48] * @BG_Ardellian takes out her blaster and dropsthe C4
+[04:48] (@BG_Ardellian): BG_Ardellian: Blaster
+[04:48] (@BG_Ardellian): 7D Roll: 3 3 6 3 2 2 3  Total: 24
+[04:48] (@BG_Ardellian): ::ooc: Zeek, your turn.
+[04:49] (%COL_Zeero): ---lol, I don't have my char sheet handy. Hang on
+[04:50] * COL_Wintermute watches time frozen
+[04:51] * %COL_Zeero knocks his chair aside, moving quickly to lunge at the tiger with his sword
+[04:51] (%COL_Zeero): !r 3
+[04:51] (@BG_Ardellian): BG_Ardellian: Dexterity
+[04:51] (@BG_Ardellian): 3D Roll: 2 2 2  Total: 9
+
+Oh yeah... Perja's shot gets the tiger in the stomach, but it's a bigass tiger, so one shot's not gonna do it. Besides, it's mad now.
+
+[04:53] (@BG_Ardellian): ::ooc: Zeek, the dex rool was your rool
+[04:53] * COL_Wintermute growls
+[04:53] (COL_Wintermute): --- ooc my turn?
+[04:53] (@BG_Ardellian): ::ooc:Yars
+[04:53] (@BG_Ardellian): ::ooc; Or Horny, if you're playing
+
+Zeek neatly slices off the tiger's whiskers
+
+[04:54] * COL_Wintermute sighs, and aims the big gun
+[04:54] (MG_Hornet): ---Just watchin :)
+[04:54] (COL_Wintermute): NICE zeero
+[04:54] * COL_Wintermute fires
+[04:54] (COL_Wintermute): 8D+2 (dice modifier: 0) (pips modifier: 0) Roll: 4 5 4 2 4 2 5 2 +2  Total: 30
+[04:55] (LT2_Iceman): ---heh, my turn :) i suppose
+[04:55] * LT2_Iceman aims his heavy blaster and fires..
+[04:55] (LT2_Iceman): LT2_Iceman: Blaster
+[04:55] (LT2_Iceman): 4D+2 Roll: 4 6 3 3 +2  Total: 18
+[04:55] (COL_Wintermute): *shouting* HAHAH I THINK I HIT IT!
+[04:55] * @BG_Ardellian fires as well... Hey, I want the Xp too
+[04:55] * LT1_Davis squeezes the trigger and fires again
+[04:55] (@BG_Ardellian): BG_Ardellian: Blaster
+[04:55] (@BG_Ardellian): 7D Roll: 2 2 4 3 4 3 5  Total: 25
+[04:55] (LT1_Davis): LT1_Davis: 5D6 -- 4 3 2.003906 5.648926 3.5 -- Total: 18.152832
+
+The shots fire wildly in all directions and when the smoke clears, there's a little pile of ashes with whiskers on top
+
+
+The British officers in the corner continue to sit and drink their beverages of choice. One is standing in the corner trying to shave with a mirror just broken by iceman's shot
+
+[04:56] (MG_Ty1): --- Don't have my char with me.
+[04:56] (COL_Wintermute): --- ooc OK. I will stop ripping off monty python.
+[04:56] * %COL_Zeero cackles "Nice work"
+[04:57] (LT2_Iceman): Oops..
+[04:57] (@BG_Ardellian): Hey, let's go back to the Imperial Palace, it's almost bed time and if we're out after curfew and cause mayhem, the Emperor's gonna be mad.
+[04:57] (COL_Wintermute): Mmmm you're right
+[04:57] (LT2_Iceman): yeah, let's go :|
+[04:57] (COL_Wintermute): Wonder if that guys leg is alright
+[04:58] (%COL_Zeero): Okeydoke
+[04:58] * COL_Wintermute points out the Brit with his leg bitten off below the knee
+
+The officers return to the Imperial Palace and sneak in unnoticed, or more probably ignored by the Imperial Guards standing at the doors.

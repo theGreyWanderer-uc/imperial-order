@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.png binary
+*.otf binary
+*.ttf binary
+*.woff2 binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+
+# Archived files: keep bytes exactly as captured
+public/legacy-files/** -text
+public/wp-content/** -text

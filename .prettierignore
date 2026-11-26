@@ -1,0 +1,8 @@
+.next/
+node_modules/
+io_archive/
+reference/
+public/
+content/
+src/components/icis/
+package-lock.json

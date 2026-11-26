@@ -1,0 +1,1133 @@
+@import "./icis-tokens.css";
+@import "@fontsource-variable/oxanium";
+@import "@fontsource/share-tech-mono";
+
+/*
+ * ICIS component styles. Hardware language:
+ *   bezel   — chamfered gunmetal housing (outermost)
+ *   plate   — recessed black or raised metal sub-panel
+ *   screen  — rounded CRT recess with vector traces
+ *   lamp    — tactile coloured key with a knurled face
+ * Colours come only from icis-tokens.css.
+ */
+
+.icis {
+  --icis-chamfer: var(--icis-chamfer-md);
+  color: var(--icis-text);
+  background: var(--icis-ground);
+  font-family: var(--icis-font-display);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.icis *,
+.icis *::before,
+.icis *::after {
+  box-sizing: border-box;
+}
+.icis :focus-visible {
+  outline: 3px solid var(--icis-focus);
+  outline-offset: 3px;
+}
+.icis-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Shared engraved label used on metal */
+.icis-engraved {
+  margin: 0;
+  color: var(--icis-ink);
+  font-family: var(--icis-font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 var(--icis-ink-emboss);
+}
+/* Shared label used on black recesses */
+.icis-legend {
+  margin: 0;
+  color: var(--_label, var(--icis-text-muted));
+  font-family: var(--icis-font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Labels follow their surface: ink on metal, muted bone on recesses */
+.icis-bezel,
+.icis-plate[data-variant="metal"] {
+  --_label: var(--icis-ink);
+}
+.icis-plate:not([data-variant="metal"]),
+.icis-screen,
+.icis-alert,
+.icis-console__lamps {
+  --_label: var(--icis-text-muted);
+}
+
+/* ── Bezel ─────────────────────────────────────────────── */
+.icis-bezel {
+  --_c: var(--icis-chamfer);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: var(--icis-gap);
+  min-width: 0;
+  padding: calc(var(--_c) * 0.6 + 1rem);
+  color: var(--icis-ink);
+  background: var(--icis-bezel-edge);
+  clip-path: polygon(
+    var(--_c) 0,
+    calc(100% - var(--_c)) 0,
+    100% var(--_c),
+    100% calc(100% - var(--_c)),
+    calc(100% - var(--_c)) 100%,
+    var(--_c) 100%,
+    0 calc(100% - var(--_c)),
+    0 var(--_c)
+  );
+}
+.icis-bezel[data-chamfer="sm"] {
+  --icis-chamfer: var(--icis-chamfer-sm);
+}
+.icis-bezel[data-chamfer="lg"] {
+  --icis-chamfer: var(--icis-chamfer-lg);
+}
+.icis-bezel::before,
+.icis-bezel::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  clip-path: inherit;
+}
+/* Brushed metal face (frame tokens live in icis-tokens.css) */
+.icis-bezel::before {
+  inset: var(--icis-frame-edge);
+  background: var(--icis-frame-face);
+  box-shadow: var(--icis-frame-face-shadow);
+}
+/* Inner milled step */
+.icis-bezel::after {
+  inset: calc(var(--_c) * 0.45 + var(--icis-frame-edge));
+  box-shadow: var(--icis-frame-step);
+}
+.icis-bezel__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+.icis-bezel__screw {
+  display: var(--icis-frame-screws);
+  position: absolute;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background:
+    linear-gradient(
+      45deg,
+      transparent 44%,
+      rgb(0 0 0 / 0.55) 44% 56%,
+      transparent 56%
+    ),
+    radial-gradient(
+      circle at 35% 35%,
+      var(--icis-bezel-hi),
+      var(--icis-bezel-lo)
+    );
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.45),
+    0 1px 0 1px rgb(255 255 255 / 0.15);
+}
+.icis-bezel__screw:nth-of-type(1) {
+  top: calc(var(--_c) * 0.5 + 0.35rem);
+  left: calc(var(--_c) * 0.5 + 0.35rem);
+}
+.icis-bezel__screw:nth-of-type(2) {
+  top: calc(var(--_c) * 0.5 + 0.35rem);
+  right: calc(var(--_c) * 0.5 + 0.35rem);
+}
+.icis-bezel__screw:nth-of-type(3) {
+  bottom: calc(var(--_c) * 0.5 + 0.35rem);
+  left: calc(var(--_c) * 0.5 + 0.35rem);
+}
+.icis-bezel__screw:nth-of-type(4) {
+  bottom: calc(var(--_c) * 0.5 + 0.35rem);
+  right: calc(var(--_c) * 0.5 + 0.35rem);
+}
+
+/* ── Plate ─────────────────────────────────────────────── */
+.icis-plate {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-width: 0;
+  padding: 1rem;
+  border-radius: var(--icis-radius-plate);
+  color: var(--icis-text);
+  background: var(--icis-recess);
+  box-shadow: var(--icis-plate-shadow);
+}
+.icis-plate[data-variant="metal"] {
+  color: var(--icis-ink);
+  background: var(--icis-plate-metal-face);
+  box-shadow: var(--icis-plate-metal-shadow);
+}
+
+/* ── Screen ────────────────────────────────────────────── */
+.icis-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+  padding: 1rem;
+  overflow: hidden;
+  border: var(--icis-screen-ring-width) solid var(--icis-screen-ring);
+  border-radius: var(--icis-radius-screen);
+  color: var(--icis-trace);
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgb(255 255 255 / 0.035),
+      transparent 70%
+    ),
+    var(--icis-screen);
+  box-shadow: var(--icis-screen-shadow);
+  font-family: var(--icis-font-mono);
+}
+.icis-screen[data-glow] {
+  text-shadow: 0 0 6px var(--icis-trace-glow);
+}
+.icis-screen[data-glow] svg {
+  filter: drop-shadow(0 0 3px var(--icis-trace-glow));
+}
+.icis-screen[data-scanlines]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgb(0 0 0 / 0.12) 0 1px,
+    transparent 1px 3px
+  );
+}
+
+/* ── Buttons ───────────────────────────────────────────── */
+.icis-button {
+  --_lamp: var(--icis-lamp-white);
+  --_lamp-fg: var(--icis-lamp-white-fg);
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: var(--icis-target);
+  min-height: var(--icis-target);
+  padding: 0.5rem 1.1rem;
+  border: 0;
+  border-radius: 0.3rem;
+  font-family: var(--icis-font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    transform 80ms ease,
+    box-shadow 120ms ease,
+    filter 120ms ease;
+}
+.icis-button[data-lamp="red"] {
+  --_lamp: var(--icis-lamp-red);
+  --_lamp-fg: var(--icis-lamp-red-fg);
+}
+.icis-button[data-lamp="blue"] {
+  --_lamp: var(--icis-lamp-blue);
+  --_lamp-fg: var(--icis-lamp-blue-fg);
+}
+.icis-button[data-lamp="yellow"] {
+  --_lamp: var(--icis-lamp-yellow);
+  --_lamp-fg: var(--icis-lamp-yellow-fg);
+}
+.icis-button[data-lamp="green"] {
+  --_lamp: var(--icis-lamp-green);
+  --_lamp-fg: var(--icis-lamp-green-fg);
+}
+.icis-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+/* Metal key */
+.icis-button[data-variant="plate"] {
+  color: var(--icis-ink);
+  background: linear-gradient(var(--icis-bezel-hi), var(--icis-bezel-lo));
+  text-shadow: 0 1px 0 var(--icis-ink-emboss);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.45),
+    0 0 0 1px var(--icis-bezel-edge),
+    0 3px 0 var(--icis-bezel-edge),
+    0 4px 6px rgb(0 0 0 / 0.5);
+}
+.icis-button[data-variant="plate"]:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.3),
+    0 0 0 1px var(--icis-bezel-edge),
+    0 1px 0 var(--icis-bezel-edge);
+}
+
+/* Lamp key: knurled coloured face in a metal collar */
+.icis-button[data-variant="lamp"] {
+  color: var(--_lamp-fg);
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgb(0 0 0 / 0.13) 0 1px,
+      transparent 1px 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(0 0 0 / 0.13) 0 1px,
+      transparent 1px 4px
+    ),
+    var(--_lamp);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    inset 0 -2px 0 rgb(0 0 0 / 0.25),
+    0 0 0 3px var(--icis-bezel),
+    0 0 0 4px var(--icis-bezel-edge);
+}
+/* Unlit: darken the face only, keep the legend readable */
+.icis-button[data-variant="lamp"][aria-pressed="false"] {
+  color: #f2efe6;
+  background:
+    linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)),
+    repeating-linear-gradient(
+      0deg,
+      rgb(0 0 0 / 0.13) 0 1px,
+      transparent 1px 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(0 0 0 / 0.13) 0 1px,
+      transparent 1px 4px
+    ),
+    var(--_lamp);
+}
+.icis-button[data-shape="hex"][aria-pressed="false"]::after {
+  background: linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)), var(--_lamp);
+}
+.icis-button[data-variant="lamp"][aria-pressed="true"] {
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.45),
+    0 0 0 3px var(--icis-bezel),
+    0 0 0 4px var(--icis-bezel-edge),
+    0 0 18px 2px var(--_lamp);
+}
+.icis-button[data-variant="lamp"]:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Screen softkey */
+.icis-button[data-variant="trace"] {
+  color: var(--icis-trace);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--icis-trace);
+  font-family: var(--icis-font-mono);
+  font-weight: 400;
+}
+.icis-button[data-variant="trace"]:hover:not(:disabled),
+.icis-button[data-variant="trace"][aria-pressed="true"] {
+  color: var(--icis-screen);
+  background: var(--icis-trace);
+}
+
+/* Hexagonal key: layers carry the shape so focus outlines stay visible */
+.icis-button[data-shape="hex"][data-variant] {
+  width: 5rem;
+  height: 5.75rem;
+  padding: 0.75rem;
+  background: none;
+  box-shadow: none;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+.icis-button[data-shape="hex"]::before,
+.icis-button[data-shape="hex"]::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.icis-button[data-shape="hex"]::before {
+  inset: 0;
+  background: linear-gradient(var(--icis-bezel-hi), var(--icis-bezel-lo));
+}
+.icis-button[data-shape="hex"]::after {
+  inset: 5px;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgb(0 0 0 / 0.1) 0 1px,
+      transparent 1px 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgb(0 0 0 / 0.1) 0 1px,
+      transparent 1px 4px
+    ),
+    var(--_lamp);
+}
+.icis-button[data-shape="hex"][data-variant="plate"]::after {
+  background: linear-gradient(var(--icis-bezel-hi), var(--icis-bezel));
+}
+.icis-button[data-shape="hex"][aria-pressed="true"] {
+  filter: drop-shadow(0 0 10px var(--_lamp));
+}
+
+/* ── Switch (rocker) ───────────────────────────────────── */
+.icis-switch {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+}
+.icis-switch__input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+.icis-switch__rocker {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  width: 2.9rem;
+  height: 4rem;
+  padding: 0.3rem;
+  border-radius: 0.3rem;
+  background: var(--icis-recess);
+  box-shadow:
+    inset 0 2px 4px rgb(0 0 0 / 0.8),
+    0 0 0 2px var(--icis-bezel-lo);
+}
+.icis-switch__paddle {
+  border-radius: 0.2rem;
+  background: linear-gradient(
+    var(--icis-bezel-lo),
+    var(--icis-bezel-hi) 40%,
+    var(--icis-bezel)
+  );
+  box-shadow: inset 0 -2px 0 rgb(0 0 0 / 0.3);
+  transition: background 120ms ease;
+}
+.icis-switch__lamp {
+  height: 0.65rem;
+  margin-top: 0.25rem;
+  border-radius: 0.1rem;
+  background: var(--icis-lamp-yellow);
+  filter: brightness(0.35) saturate(0.5);
+  transition: filter 120ms ease;
+}
+.icis-switch__input:checked + .icis-switch__rocker .icis-switch__paddle {
+  background: linear-gradient(
+    var(--icis-bezel),
+    var(--icis-bezel-hi) 60%,
+    var(--icis-bezel-lo)
+  );
+  box-shadow: inset 0 2px 0 rgb(0 0 0 / 0.3);
+}
+.icis-switch__input:checked + .icis-switch__rocker .icis-switch__lamp {
+  filter: none;
+  box-shadow: 0 0 10px var(--icis-lamp-yellow);
+}
+.icis-switch__input:focus-visible + .icis-switch__rocker {
+  outline: 3px solid var(--icis-focus);
+  outline-offset: 3px;
+}
+.icis-switch__input:disabled {
+  cursor: not-allowed;
+}
+.icis-switch:has(.icis-switch__input:disabled) {
+  opacity: 0.45;
+}
+
+/* ── Slider ────────────────────────────────────────────── */
+.icis-slider {
+  display: inline-grid;
+  justify-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.icis-slider[data-orientation="horizontal"] {
+  display: grid;
+  justify-items: stretch;
+}
+.icis-slider__track {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0.6rem;
+  border-radius: 0.4rem;
+  background:
+    repeating-linear-gradient(
+        0deg,
+        var(--icis-trace-dim) 0 1px,
+        transparent 1px 10px
+      )
+      left 0.35rem center / 0.35rem 100% no-repeat,
+    repeating-linear-gradient(
+        0deg,
+        var(--icis-trace-dim) 0 1px,
+        transparent 1px 10px
+      )
+      right 0.35rem center / 0.35rem 100% no-repeat,
+    var(--icis-recess);
+  box-shadow:
+    inset 0 2px 6px rgb(0 0 0 / 0.85),
+    0 0 0 2px var(--icis-bezel-lo);
+}
+.icis-slider[data-orientation="horizontal"] .icis-slider__track {
+  background:
+    repeating-linear-gradient(
+        90deg,
+        var(--icis-trace-dim) 0 1px,
+        transparent 1px 10px
+      )
+      center top 0.3rem / 100% 0.3rem no-repeat,
+    var(--icis-recess);
+}
+.icis-slider__input {
+  --_thumb-w: 3rem;
+  --_thumb-h: 1.6rem;
+  width: 12rem;
+  height: var(--_thumb-h);
+  margin: 0;
+  background: transparent;
+  appearance: none;
+  cursor: grab;
+}
+.icis-slider[data-orientation="horizontal"] .icis-slider__input {
+  width: 100%;
+}
+.icis-slider[data-orientation="vertical"] .icis-slider__input {
+  --_thumb-w: 1.6rem;
+  --_thumb-h: 3rem;
+  width: var(--_thumb-w);
+  height: 12rem;
+  writing-mode: vertical-lr;
+  direction: rtl;
+}
+.icis-slider__input::-webkit-slider-runnable-track {
+  height: 0.35rem;
+  border-radius: 0.2rem;
+  background: #000;
+  box-shadow: inset 0 0 0 1px var(--icis-recess-edge);
+}
+.icis-slider[data-orientation="vertical"]
+  .icis-slider__input::-webkit-slider-runnable-track {
+  width: 0.35rem;
+  height: auto;
+}
+.icis-slider__input::-moz-range-track {
+  height: 0.35rem;
+  border-radius: 0.2rem;
+  background: #000;
+  box-shadow: inset 0 0 0 1px var(--icis-recess-edge);
+}
+.icis-slider[data-orientation="vertical"]
+  .icis-slider__input::-moz-range-track {
+  width: 0.35rem;
+  height: 100%;
+}
+.icis-slider__input::-webkit-slider-thumb {
+  width: var(--_thumb-w);
+  height: var(--_thumb-h);
+  margin-top: calc((0.35rem - var(--_thumb-h)) / 2);
+  border: 0;
+  border-radius: 0.2rem;
+  appearance: none;
+  background:
+    repeating-linear-gradient(
+        90deg,
+        rgb(0 0 0 / 0.35) 0 1px,
+        transparent 1px 4px
+      )
+      center / 70% 55% no-repeat,
+    linear-gradient(var(--icis-bezel-hi), var(--icis-bezel-lo));
+  box-shadow:
+    0 0 0 1px var(--icis-bezel-edge),
+    0 3px 4px rgb(0 0 0 / 0.6);
+}
+.icis-slider[data-orientation="vertical"]
+  .icis-slider__input::-webkit-slider-thumb {
+  margin-top: 0;
+  margin-left: calc((0.35rem - var(--_thumb-w)) / 2);
+  background:
+    repeating-linear-gradient(
+        0deg,
+        rgb(0 0 0 / 0.35) 0 1px,
+        transparent 1px 4px
+      )
+      center / 55% 70% no-repeat,
+    linear-gradient(90deg, var(--icis-bezel-hi), var(--icis-bezel-lo));
+}
+.icis-slider__input::-moz-range-thumb {
+  width: var(--_thumb-w);
+  height: var(--_thumb-h);
+  border: 0;
+  border-radius: 0.2rem;
+  background:
+    repeating-linear-gradient(
+        90deg,
+        rgb(0 0 0 / 0.35) 0 1px,
+        transparent 1px 4px
+      )
+      center / 70% 55% no-repeat,
+    linear-gradient(var(--icis-bezel-hi), var(--icis-bezel-lo));
+  box-shadow:
+    0 0 0 1px var(--icis-bezel-edge),
+    0 3px 4px rgb(0 0 0 / 0.6);
+}
+.icis-slider__input:focus-visible {
+  outline: none;
+}
+.icis-slider__track:has(.icis-slider__input:focus-visible) {
+  outline: 3px solid var(--icis-focus);
+  outline-offset: 3px;
+}
+.icis-slider__input:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.icis-slider__value {
+  color: var(--icis-text);
+  font-family: var(--icis-font-mono);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.icis-slider__description {
+  color: var(--icis-text-muted);
+  font-size: 0.75rem;
+}
+
+/* ── Input ─────────────────────────────────────────────── */
+.icis-field {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.icis-field__input {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--icis-target);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--icis-recess-edge);
+  border-radius: 0.25rem;
+  color: var(--icis-trace);
+  background: var(--icis-screen);
+  box-shadow: inset 0 2px 5px rgb(0 0 0 / 0.8);
+  caret-color: var(--icis-trace);
+  font-family: var(--icis-font-mono);
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+}
+.icis-field__input::placeholder {
+  color: var(--icis-text-muted);
+  opacity: 0.7;
+}
+.icis-field__input[aria-invalid="true"] {
+  border-color: var(--icis-state-critical);
+}
+.icis-field__description {
+  margin: 0;
+  color: var(--_label, var(--icis-text-muted));
+  font-size: 0.8rem;
+}
+.icis-field__error {
+  margin: 0;
+  color: var(--icis-state-critical);
+  font-family: var(--icis-font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+/* ── Indicators ────────────────────────────────────────── */
+.icis-indicator {
+  --_state: var(--icis-state-nominal);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--icis-font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.icis-indicator__lamp {
+  flex: none;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 2px;
+  background: var(--_state);
+  box-shadow: 0 0 8px var(--_state);
+}
+.icis-indicator[data-state="offline"] .icis-indicator__lamp,
+.icis-indicator[data-state="stale"] .icis-indicator__lamp {
+  box-shadow: none;
+}
+.icis-indicator[data-state="critical"] .icis-indicator__lamp {
+  animation: icis-blink 1s steps(2, jump-none) infinite;
+}
+
+.icis-strip {
+  display: inline-flex;
+  gap: 0.35rem;
+  padding: 0.4rem 0.55rem;
+  border-radius: 0.35rem;
+  background: linear-gradient(var(--icis-bezel-lo), var(--icis-bezel));
+  box-shadow:
+    inset 0 2px 3px rgb(0 0 0 / 0.5),
+    0 0 0 1px var(--icis-bezel-edge);
+}
+.icis-strip__lamp {
+  width: 1.1rem;
+  height: 0.8rem;
+  border-radius: 2px;
+  background: #050505;
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.9);
+}
+.icis-strip__lamp[data-on] {
+  background: var(--icis-lamp-white);
+  box-shadow: 0 0 6px var(--icis-trace-glow);
+}
+
+/* ── Readout ───────────────────────────────────────────── */
+.icis-readout {
+  --_state: var(--icis-state-nominal);
+  display: grid;
+  gap: 0.2rem;
+  min-width: 0;
+}
+.icis-readout[data-state="caution"] {
+  --_state: var(--icis-state-caution);
+}
+.icis-readout[data-state="critical"] {
+  --_state: var(--icis-state-critical);
+}
+.icis-readout[data-state="stale"] {
+  --_state: var(--icis-state-stale);
+}
+.icis-readout[data-state="offline"] {
+  --_state: var(--icis-state-offline);
+}
+.icis-readout__value {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  color: var(--_state);
+  font-family: var(--icis-font-mono);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.icis-readout[data-face="numeric"] .icis-readout__number {
+  font-family: var(--icis-font-numeric);
+  letter-spacing: 0.06em;
+}
+.icis-readout__unit {
+  color: var(--icis-text-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.icis-readout__flag {
+  padding: 0 0.3rem;
+  border: 1px solid currentColor;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+}
+
+/* Indicator / meter states share one mapping */
+.icis-indicator[data-state="caution"],
+.icis-meter[data-state="caution"] {
+  --_state: var(--icis-state-caution);
+}
+.icis-indicator[data-state="critical"],
+.icis-meter[data-state="critical"] {
+  --_state: var(--icis-state-critical);
+}
+.icis-indicator[data-state="stale"],
+.icis-meter[data-state="stale"] {
+  --_state: var(--icis-state-stale);
+}
+.icis-indicator[data-state="offline"],
+.icis-meter[data-state="offline"] {
+  --_state: var(--icis-state-offline);
+}
+
+/* ── Meter (segmented bar) ─────────────────────────────── */
+.icis-meter {
+  --_state: var(--icis-state-nominal);
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+.icis-meter__head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.icis-meter__value {
+  color: var(--_state);
+  font-family: var(--icis-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+.icis-meter__bar {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: 3px;
+  padding: 0.35rem;
+  border-radius: 0.3rem;
+  background: linear-gradient(var(--icis-bezel-lo), var(--icis-bezel));
+  box-shadow:
+    inset 0 2px 3px rgb(0 0 0 / 0.5),
+    0 0 0 1px var(--icis-bezel-edge);
+}
+.icis-meter__segment {
+  height: 1.1rem;
+  border-radius: 1px;
+  background: #060606;
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.9);
+}
+.icis-meter__segment[data-on] {
+  background: var(--_state);
+  box-shadow: 0 0 5px var(--_state);
+}
+
+/* ── Alert ─────────────────────────────────────────────── */
+.icis-alert {
+  --_state: var(--icis-trace);
+  display: grid;
+  grid-template-columns: 0.6rem 1fr;
+  gap: 0 0.9rem;
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-radius: 0.3rem;
+  color: var(--icis-text);
+  background: var(--icis-recess);
+  box-shadow:
+    inset 0 2px 6px rgb(0 0 0 / 0.8),
+    0 0 0 1px var(--icis-recess-edge);
+  font-family: var(--icis-font-mono);
+}
+.icis-alert::before {
+  content: "";
+  grid-row: 1 / span 2;
+  border-radius: 0.3rem 0 0 0.3rem;
+  background: var(--_state);
+}
+.icis-alert[data-severity="caution"] {
+  --_state: repeating-linear-gradient(
+    -45deg,
+    var(--icis-state-caution) 0 6px,
+    #000 6px 12px
+  );
+}
+.icis-alert[data-severity="critical"] {
+  --_state: repeating-linear-gradient(
+    -45deg,
+    var(--icis-state-critical) 0 6px,
+    #000 6px 12px
+  );
+}
+.icis-alert__title {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.icis-alert[data-severity="caution"] .icis-alert__title {
+  color: var(--icis-state-caution);
+}
+.icis-alert[data-severity="critical"] .icis-alert__title {
+  color: var(--icis-state-critical);
+}
+.icis-alert__body {
+  grid-column: 2;
+  margin: 0.2rem 0 0;
+  color: var(--icis-text-muted);
+  font-size: 0.85rem;
+}
+
+/* ── Tabs ──────────────────────────────────────────────── */
+.icis-tabs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.45rem;
+  border-radius: 0.4rem;
+  background: var(--icis-recess);
+  box-shadow: var(--icis-slot-shadow);
+}
+.icis-tabs__trigger {
+  min-height: var(--icis-target);
+  padding: 0.4rem 1rem 0.55rem;
+  border: 0;
+  border-radius: 0.25rem;
+  color: var(--icis-ink);
+  background: linear-gradient(var(--icis-bezel-hi), var(--icis-bezel-lo));
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.4),
+    inset 0 -4px 0 #050505;
+  font-family: var(--icis-font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 var(--icis-ink-emboss);
+  cursor: pointer;
+}
+.icis-tabs__trigger[data-state="active"] {
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.4),
+    inset 0 -4px 0 var(--icis-trace),
+    0 4px 10px -4px var(--icis-trace-glow);
+}
+.icis-tabs__content {
+  margin-top: var(--icis-gap);
+}
+
+/* ── Scope ─────────────────────────────────────────────── */
+.icis-scope {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.icis-scope__grid,
+.icis-scope__trace {
+  fill: none;
+  stroke: var(--icis-trace);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.icis-scope__grid[data-dim] {
+  stroke: var(--icis-trace-dim);
+  stroke-width: 1;
+}
+.icis-scope__trace[data-tone="dim"] {
+  stroke: var(--icis-trace-dim);
+}
+.icis-scope__trace[data-tone="strong"] {
+  stroke: var(--icis-trace-strong);
+  stroke-width: 2.5;
+}
+.icis-scope__trace[data-tone="critical"] {
+  stroke: var(--icis-state-critical);
+}
+.icis-scope__trace[data-dashed] {
+  stroke-dasharray: 4 4;
+}
+.icis-scope__fill {
+  fill: var(--icis-trace);
+  stroke: none;
+}
+.icis-scope__label {
+  fill: var(--icis-trace);
+  font-family: var(--icis-font-mono);
+  font-size: 3px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.icis-scope__sweep {
+  transform-box: view-box;
+  animation: icis-sweep 4s linear infinite;
+}
+
+/* ── Glyph text ────────────────────────────────────────── */
+.icis-glyph {
+  display: inline-grid;
+  gap: 0.1rem;
+}
+.icis-glyph__text {
+  font-size: 1.1em;
+  letter-spacing: 0.08em;
+}
+.icis-glyph[data-script="aurebesh"] .icis-glyph__text {
+  font-family: var(--icis-font-aurebesh);
+}
+.icis-glyph[data-script="droid"] .icis-glyph__text {
+  font-family: var(--icis-font-droid);
+}
+.icis-glyph[data-script="numeric"] .icis-glyph__text {
+  font-family: var(--icis-font-numeric);
+}
+.icis-glyph[data-script="symbols"] .icis-glyph__text {
+  font-family: var(--icis-font-symbols);
+  letter-spacing: 0.25em;
+}
+.icis-glyph__caption {
+  color: currentColor;
+  opacity: 0.75;
+  font-family: var(--icis-font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ── Block: control console ────────────────────────────── */
+.icis-console__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) auto minmax(0, 1.3fr);
+  grid-template-areas:
+    "circuits hex screen"
+    "rails lamps screen"
+    "rails lamps data";
+  gap: 1.25rem;
+  align-items: start;
+}
+.icis-console__circuits {
+  grid-area: circuits;
+}
+.icis-console__hex {
+  grid-area: hex;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: center;
+  gap: 0 0.3rem;
+}
+.icis-console__hex > :nth-child(3) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin-top: -1.1rem;
+}
+.icis-console__screen {
+  grid-area: screen;
+}
+.icis-console__rails {
+  grid-area: rails;
+  align-self: stretch;
+  align-items: center;
+  align-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1.5rem;
+}
+.icis-console__lamps {
+  grid-area: lamps;
+  align-self: stretch;
+  align-content: center;
+  display: grid;
+  gap: 0.9rem;
+  justify-items: stretch;
+  padding: 0.75rem;
+  border-radius: var(--icis-radius-plate);
+  background: var(--icis-recess);
+  box-shadow: var(--icis-lamp-bay-shadow);
+}
+.icis-console__lamps > .icis-button {
+  min-height: 3.5rem;
+  min-width: 5.5rem;
+}
+.icis-console__data {
+  grid-area: data;
+}
+.icis-console__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+.icis-console__key {
+  align-self: center;
+  border-radius: 50%;
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: 0;
+  font-size: 0.65rem;
+}
+.icis-console__screen-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.icis-console__status {
+  margin: 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.3rem;
+  color: var(--icis-trace);
+  background: var(--icis-screen);
+  box-shadow: inset 0 2px 5px rgb(0 0 0 / 0.8);
+  font-family: var(--icis-font-mono);
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+}
+@media (max-width: 64rem) {
+  .icis-console__grid {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "screen screen"
+      "circuits hex"
+      "rails lamps"
+      "data data";
+  }
+}
+@media (max-width: 40rem) {
+  .icis-console__grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "screen"
+      "data"
+      "circuits"
+      "hex"
+      "rails"
+      "lamps";
+  }
+  .icis-console__lamps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ── Motion ────────────────────────────────────────────── */
+@keyframes icis-blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+@keyframes icis-sweep {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .icis *,
+  .icis *::before,
+  .icis *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

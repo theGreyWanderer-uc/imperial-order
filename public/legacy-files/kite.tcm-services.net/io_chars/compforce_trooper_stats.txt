@@ -1,0 +1,69 @@
+A Special Forces Skills after Graduation
+
+The numbers you see after an attribute is the minimum score that attribute must have,
+and a char may add dices if his total attribute score does not excead 18D.  The 
+numbers after the skills are what the players has learned in there training.  They 
+must have these skills, all the other skills may be chosen by the player to reflect
+what he knew before his training to a max of 32.  He may then add his 7D in all his 
+skills excepthe may not excead the limit of 6D in one such skill. The equipement seen 
+are the isiued equipement and they must have this equipement when sent on a mission.  
+Any more equipement will be issued depending on the goals of there mission.
+
+
+------------------------------------------------------
+CompForce Commando:
+
+Dexterity:
+Blaster:
+Brawling Parry:
+Dodge:
+Grenade:
+Melee Combat:
+Melee Parry:
+
+Knowledge:
+Survival:
+Tactics:
+
+Mechanical:
+
+Perception:
+Command:
+Search:
+
+Strength:
+Stamina:
+
+Technical:
+Blaster Repair:
+Security
+
+Equipment:
+Loadout 1 (Scout Trooper)
+*Scout Trooper Armor (+2 Physical and Energy)
+*Blaster Pistol (dam 4D)
+*Blaster Rifle (dam 5D)
+*Concussion Grenades (dam 5D/4D/3D/2D)
+*Thermal Detonator (On back of belt) 
+
+Loadout 2 (Heavy Trooper)
+*Stormtrooper Armor (+2D Physical, +1D, -1D DEX and related skills)
+*Helmet (Comlink; MFTAS +2D to ranged when target is moving faster than 10m; +2D to PER in low visability situations)
+*Electrobinoculars
+*Light Repeating Blaster (6D dam)
+*Concussion Grenades (dam 5D/4D/3D/2D)
+*Thermal Detonator (On back of belt) 
+
+Utility Belt (Standard issue)
+*2 Medkits
+*Holds extra ammunition
+*Spare rations
+*Swingline
+*Survival gear flares
+*Concussion Grenades
+*Thermal Detonator on back of belt 
+
+Backpack (Field use only)
+*Life-Support Pack (self-contained oxygen aparatus)
+*Magnetic Boots
+*Gear Storage
