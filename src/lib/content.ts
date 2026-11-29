@@ -69,10 +69,12 @@ export const pages = content.pages.filter((page) => !page.missing);
  * are skipped by the generic [slug] route. The extracted original stays in the
  * JSON for search and as the record of the archived page.
  */
-export const customRoutes = new Set(["game-editing"]);
+export const customRoutes = new Set(["game-editing", "io-battles"]);
 
 /** Search excerpt overrides for hand-maintained pages. */
 const excerptOverrides: Record<string, string> = {
+  "io-battles":
+    "The Imperial Order's official Battles I–XXVIII (1997–2003): creators, missions, story and outcome for each, plus the lost Battle XXV and the unfinished XXVII and Eclipse of the Force campaign.",
   "game-editing":
     "The classic editors (TIE Fighter Workshop, XvtED, AlliED, TIE2XvT and JED), their current status, and the modern replacements YOGEME and SED / ZED.",
 };
